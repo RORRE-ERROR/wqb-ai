@@ -1,0 +1,8 @@
+[
+  {"expr": "signed_power(rank(-1 * ts_delta(close, 5)) * rank(volume / adv20), 0.0027)", "region":"USA","universe":"TOP1000","delay":0,"decay": 8, "neut": "MARKET", "trunc": 0.01, "source": "d0-revXvol-T1k", "category": "d0"},
+  {"expr": "signed_power(rank(-1 * returns) * rank(volume / adv20), 0.0027)", "region":"USA","universe":"TOP1000","delay":0,"decay": 6, "neut": "MARKET", "trunc": 0.01, "source": "d0-ret1rev-T1k", "category": "d0"},
+  {"expr": "signed_power(rank(-1 * ts_delta(close, 3)) * rank(ts_rank(volume, 60)), 0.0027)", "region":"USA","universe":"TOP1000","delay":0,"decay": 8, "neut": "MARKET", "trunc": 0.01, "source": "d0-rev3Xvol-T1k", "category": "d0"},
+  {"expr": "0.5 * rank(ts_rank(volume, 60) * (1 - ts_rank((close + high) - low, 20)) * (1 - ts_rank(returns, 60))) + 0.5 * rank(ts_rank(volume, 20) * (1 - ts_rank((close + high) - low, 10)) * (1 - ts_rank(returns, 20)))", "region":"USA","universe":"TOP1000","delay":0,"decay": 8, "neut": "SUBINDUSTRY", "trunc": 0.005, "source": "d0-dual-T1k", "category": "d0"},
+  {"expr": "ts_rank(volume, 60) * (1 - ts_rank((close + high) - low, 20)) * (1 - ts_rank(returns, 60))", "region":"USA","universe":"TOP500","delay":0,"decay": 8, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "d0-longwin-T500", "category": "d0"},
+  {"expr": "signed_power(rank(-1 * ts_delta(close, 5)) * rank(volume / adv20), 0.0027)", "region":"USA","universe":"TOP1000","delay":0,"decay": 12, "neut": "MARKET", "trunc": 0.01, "source": "d0-revXvol-T1k-d12", "category": "d0"}
+]

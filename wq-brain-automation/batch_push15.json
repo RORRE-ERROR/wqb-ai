@@ -1,0 +1,8 @@
+[
+  {"expr": "rank(composite_factor_score_derivative)", "decay": 4, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "m16-composite", "category": "model16_orth"},
+  {"expr": "rank(fscore_bfl_momentum)", "decay": 6, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "m16-momentum", "category": "model16_orth"},
+  {"expr": "rank(fscore_bfl_quality)", "decay": 6, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "m16-quality", "category": "model16_orth"},
+  {"expr": "rank(analyst_revision_rank_derivative)", "decay": 4, "neut": "SECTOR", "trunc": 0.01, "source": "m16-anlrev", "category": "model16_orth"},
+  {"expr": "rank(earnings_certainty_rank_derivative)", "decay": 6, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "m16-earncert", "category": "model16_orth"},
+  {"expr": "rank(cashflow_efficiency_rank_derivative)", "decay": 6, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "m16-cfeff", "category": "model16_orth"}
+]

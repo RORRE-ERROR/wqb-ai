@@ -1,0 +1,8 @@
+[
+  {"expr": "rank(fscore_bfl_value)", "decay": 4, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "disc-value", "category": "disc"},
+  {"expr": "rank(fscore_profitability)", "decay": 4, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "disc-profit", "category": "disc"},
+  {"expr": "rank(price_momentum_module_score)", "decay": 4, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "disc-pmom", "category": "disc"},
+  {"expr": "rank(momentum_analyst_composite_score)", "decay": 4, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "disc-amom", "category": "disc"},
+  {"expr": "rank(mdl77_pricemomentumfactor_w62isr)", "decay": 4, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "disc-26wk", "category": "disc"},
+  {"expr": "rank(relative_valuation_rank_derivative)", "decay": 4, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "disc-relval", "category": "disc"}
+]

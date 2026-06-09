@@ -1,0 +1,23 @@
+17:05:33 runner 10 expressions in batch, 10 fresh (after dedup vs state)
+17:05:42 brain Authenticated as thettunoakar.tom@gmail.com
+17:05:42 brain simulate failed for 'group_zscore(winsorize(ebit / (assets + 1e-6) - ts_delta(assets, 250) / (assets + 1e-6), std=4), industry)': unsupported operand type(s) for +: 'float' and 'SimSettings'
+17:05:42 pipeline [—] group_zscore(winsorize(ebit / (assets + 1e-6) - ts_delta(assets, 250) / (assets + 1e-6), std=4), industry)  ->  ERROR: unsupported operand type(s) for +: 'float' and 'SimSettings'
+17:05:43 brain simulate failed for 'group_rank((cashflow_op - capex) / (assets + 1e-6), industry) - group_rank(ts_std_dev((cashflow_op - capex) / (assets + 1e-6), 250), industry)': unsupported operand type(s) for +: 'float' and 'SimSettings'
+17:05:43 pipeline [—] group_rank((cashflow_op - capex) / (assets + 1e-6), industry) - group_rank(ts_std_dev((cashflow_op - capex) / (assets + 1e-6), 250), industry)  ->  ERROR: unsupported operand type(s) for +: 'float' and 'SimSettings'
+17:05:43 brain simulate failed for 'group_zscore(ts_delta(ebit / (actual_sales_value_quarterly + 1e-6), 250), subindustry)': unsupported operand type(s) for +: 'float' and 'SimSettings'
+17:05:43 pipeline [—] group_zscore(ts_delta(ebit / (actual_sales_value_quarterly + 1e-6), 250), subindustry)  ->  ERROR: unsupported operand type(s) for +: 'float' and 'SimSettings'
+17:05:43 brain simulate failed for 'group_rank(cashflow_op / (ebitda + 1e-6), industry) - group_rank(ts_mean(accrued_liabilities_total / (assets + 1e-6), 60), industry)': unsupported operand type(s) for +: 'float' and 'SimSettings'
+17:05:43 pipeline [—] group_rank(cashflow_op / (ebitda + 1e-6), industry) - group_rank(ts_mean(accrued_liabilities_total / (assets + 1e-6), 60), industry)  ->  ERROR: unsupported operand type(s) for +: 'float' and 'SimSettings'
+17:05:43 brain simulate failed for 'group_zscore(ts_delta(adj_net_income_avg, 60) / (adj_net_income_stddev + 1e-6), subindustry)': unsupported operand type(s) for +: 'float' and 'SimSettings'
+17:05:43 pipeline [—] group_zscore(ts_delta(adj_net_income_avg, 60) / (adj_net_income_stddev + 1e-6), subindustry)  ->  ERROR: unsupported operand type(s) for +: 'float' and 'SimSettings'
+17:05:43 brain simulate failed for 'group_zscore(-ts_delta(debt / (assets + 1e-6), 250), subindustry)': unsupported operand type(s) for +: 'float' and 'SimSettings'
+17:05:43 pipeline [—] group_zscore(-ts_delta(debt / (assets + 1e-6), 250), subindustry)  ->  ERROR: unsupported operand type(s) for +: 'float' and 'SimSettings'
+17:05:44 brain simulate failed for 'group_zscore(current_ratio, industry) + group_zscore(ts_delta(cashflow_op, 120) / (assets + 1e-6), industry)': unsupported operand type(s) for +: 'float' and 'SimSettings'
+17:05:44 pipeline [—] group_zscore(current_ratio, industry) + group_zscore(ts_delta(cashflow_op, 120) / (assets + 1e-6), industry)  ->  ERROR: unsupported operand type(s) for +: 'float' and 'SimSettings'
+17:05:44 brain simulate failed for 'group_zscore(ts_delta(actual_eps_value_quarterly, 90) / (ts_std_dev(actual_eps_value_quarterly, 250) + 1e-6), industry)': unsupported operand type(s) for +: 'float' and 'SimSettings'
+17:05:44 pipeline [—] group_zscore(ts_delta(actual_eps_value_quarterly, 90) / (ts_std_dev(actual_eps_value_quarterly, 250) + 1e-6), industry)  ->  ERROR: unsupported operand type(s) for +: 'float' and 'SimSettings'
+17:05:44 brain simulate failed for 'group_rank((anl4_afv4_cfps_mean - anl4_af_cfps_value) / (abs(anl4_af_cfps_value) + 1e-6), industry) - 0.5': unsupported operand type(s) for +: 'float' and 'SimSettings'
+17:05:44 pipeline [—] group_rank((anl4_afv4_cfps_mean - anl4_af_cfps_value) / (abs(anl4_af_cfps_value) + 1e-6), industry) - 0.5  ->  ERROR: unsupported operand type(s) for +: 'float' and 'SimSettings'
+17:05:44 brain simulate failed for 'group_zscore(-ts_mean(adj_net_income_stddev / (abs(adj_net_income_median) + 1e-6), 120), subindustry)': unsupported operand type(s) for +: 'float' and 'SimSettings'
+17:05:44 pipeline [—] group_zscore(-ts_mean(adj_net_income_stddev / (abs(adj_net_income_median) + 1e-6), 120), subindustry)  ->  ERROR: unsupported operand type(s) for +: 'float' and 'SimSettings'
+17:05:44 runner Round done. Submitted this run: 0 ([]). Total submitted: 0/20.

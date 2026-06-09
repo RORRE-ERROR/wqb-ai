@@ -1,0 +1,5 @@
+[
+  {"expr": "ts_zscore(rp_css_ratings, 22)", "decay": 4, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "news-sentiment-z", "category": "news_orth"},
+  {"expr": "ts_av_diff(rp_css_ratings, 60)", "decay": 6, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "news-sentiment-avdiff", "category": "news_orth"},
+  {"expr": "rank(mean_news_impact_projection)", "decay": 4, "neut": "SECTOR", "trunc": 0.01, "source": "news-impact", "category": "news_orth"}
+]

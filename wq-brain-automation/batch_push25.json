@@ -1,0 +1,5 @@
+[
+  {"expr": "0.3 * rank(ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))) + 0.4 * rank(-1 * relative_valuation_rank_derivative) + 0.3 * rank(-1 * price_momentum_module_score)", "decay": 8, "neut": "SUBINDUSTRY", "trunc": 0.005, "source": "ens-CMP32lo+relval+pmom", "category": "ensemble"},
+  {"expr": "0.35 * rank(ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))) + 0.35 * rank(-1 * relative_valuation_rank_derivative) + 0.3 * rank(fscore_bfl_value)", "decay": 8, "neut": "SUBINDUSTRY", "trunc": 0.005, "source": "ens-CMP32+relval+value", "category": "ensemble"},
+  {"expr": "0.3 * rank(ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))) + 0.35 * rank(-1 * relative_valuation_rank_derivative) + 0.35 * rank(-1 * momentum_analyst_composite_score)", "decay": 8, "neut": "SUBINDUSTRY", "trunc": 0.005, "source": "ens-CMP32lo+relval+amom", "category": "ensemble"}
+]

@@ -1,0 +1,32 @@
+09:53:31 brain Authenticated as thettunoakar.tom@gmail.com
+stream started: keeping 3 sims in flight until 23:59
+09:55:26 autorun   submit rejected for Vk8EogA8: submission rejected (failed checks / quota): {"is":{"checks":[{"name":"LOW_SHARPE","result":"PASS","limit":1.25,"value":1.64},{"name":"LOW_FITNESS","result":"PASS","limit":1.0,"value":1.28},{"name":"LOW_TURNOVER","result":"PASS","limit":0.01,"value":0.1936},{"name":"HIGH_TURNOVER","result":"PASS","limit":0.7,"value":0.1936},{"name":"CONCENTRAT
+  rej(corr) fit=1.28 LW60+comp+amom|w0.4|d8SUB0.005
+09:56:19 autorun   submit rejected for Wjgdmw1Q: submission rejected (failed checks / quota): {"is":{"checks":[{"name":"LOW_SHARPE","result":"PASS","limit":1.25,"value":1.83},{"name":"LOW_FITNESS","result":"PASS","limit":1.0,"value":1.55},{"name":"LOW_TURNOVER","result":"PASS","limit":0.01,"value":0.1547},{"name":"HIGH_TURNOVER","result":"PASS","limit":0.7,"value":0.1547},{"name":"CONCENTRAT
+  rej(corr) fit=1.55 LW60+comp+relval|w0.4|d8SUB0.005
+09:56:42 autorun   submit rejected for RRrYLZ10: submission rejected (failed checks / quota): {"is":{"checks":[{"name":"LOW_SHARPE","result":"PASS","limit":1.25,"value":1.55},{"name":"LOW_FITNESS","result":"PASS","limit":1.0,"value":1.13},{"name":"LOW_TURNOVER","result":"PASS","limit":0.01,"value":0.2091},{"name":"HIGH_TURNOVER","result":"PASS","limit":0.7,"value":0.2091},{"name":"CONCENTRAT
+  rej(corr) fit=1.13 LW60+comp+pmom|w0.4|d8SUB0.005
+09:59:16 autorun   submit rejected for akOl31Y6: submission rejected (failed checks / quota): {"is":{"checks":[{"name":"LOW_SHARPE","result":"PASS","limit":1.25,"value":2.07},{"name":"LOW_FITNESS","result":"PASS","limit":1.0,"value":1.55},{"name":"LOW_TURNOVER","result":"PASS","limit":0.01,"value":0.1857},{"name":"HIGH_TURNOVER","result":"PASS","limit":0.7,"value":0.1857},{"name":"CONCENTRAT
+  rej(corr) fit=1.55 LW60+comp+eps|w0.4|d8SUB0.005
+09:59:34 autorun   submit rejected for RRrYL7j1: submission rejected (failed checks / quota): {"is":{"checks":[{"name":"LOW_SHARPE","result":"PASS","limit":1.25,"value":2.33},{"name":"LOW_FITNESS","result":"PASS","limit":1.0,"value":1.41},{"name":"LOW_TURNOVER","result":"PASS","limit":0.01,"value":0.3117},{"name":"HIGH_TURNOVER","result":"PASS","limit":0.7,"value":0.3117},{"name":"CONCENTRAT
+  rej(corr) fit=1.41 LW60+comp+pead|w0.4|d8SUB0.005
+10:03:27 autorun   submit rejected for 2rKRko5w: submission rejected (failed checks / quota): {"is":{"checks":[{"name":"LOW_SHARPE","result":"PASS","limit":1.25,"value":1.83},{"name":"LOW_FITNESS","result":"PASS","limit":1.0,"value":1.55},{"name":"LOW_TURNOVER","result":"PASS","limit":0.01,"value":0.1548},{"name":"HIGH_TURNOVER","result":"PASS","limit":0.7,"value":0.1548},{"name":"CONCENTRAT
+  rej(corr) fit=1.55 LW60+comp+cfeff|w0.4|d8SUB0.005
+10:03:46 autorun   submit rejected for 78dQV5Kx: submission rejected (failed checks / quota): {"is":{"checks":[{"name":"LOW_SHARPE","result":"PASS","limit":1.25,"value":1.82},{"name":"LOW_FITNESS","result":"PASS","limit":1.0,"value":1.54},{"name":"LOW_TURNOVER","result":"PASS","limit":0.01,"value":0.1549},{"name":"HIGH_TURNOVER","result":"PASS","limit":0.7,"value":0.1549},{"name":"CONCENTRAT
+  rej(corr) fit=1.54 LW60+comp+earncert|w0.4|d8SUB0.005
+  ... tested=10 submitted=0 rej=7
+10:06:53 autorun   submit rejected for mLXAOee6: submission rejected (failed checks / quota): {"is":{"checks":[{"name":"LOW_SHARPE","result":"PASS","limit":1.25,"value":1.62},{"name":"LOW_FITNESS","result":"PASS","limit":1.0,"value":1.26},{"name":"LOW_TURNOVER","result":"PASS","limit":0.01,"value":0.1933},{"name":"HIGH_TURNOVER","result":"PASS","limit":0.7,"value":0.1933},{"name":"CONCENTRAT
+  rej(corr) fit=1.26 LW60+anlrev+amom|w0.4|d8SUB0.005
+10:08:25 autorun   submit rejected for N1O6MjNL: submission rejected (failed checks / quota): {"is":{"checks":[{"name":"LOW_SHARPE","result":"PASS","limit":1.25,"value":1.81},{"name":"LOW_FITNESS","result":"PASS","limit":1.0,"value":1.53},{"name":"LOW_TURNOVER","result":"PASS","limit":0.01,"value":0.1541},{"name":"HIGH_TURNOVER","result":"PASS","limit":0.7,"value":0.1541},{"name":"CONCENTRAT
+  rej(corr) fit=1.53 LW60+anlrev+relval|w0.4|d8SUB0.005
+10:09:07 autorun   submit rejected for Gro6VoE5: submission rejected (failed checks / quota): {"is":{"checks":[{"name":"LOW_SHARPE","result":"PASS","limit":1.25,"value":1.54},{"name":"LOW_FITNESS","result":"PASS","limit":1.0,"value":1.12},{"name":"LOW_TURNOVER","result":"PASS","limit":0.01,"value":0.2089},{"name":"HIGH_TURNOVER","result":"PASS","limit":0.7,"value":0.2089},{"name":"CONCENTRAT
+  rej(corr) fit=1.12 LW60+anlrev+pmom|w0.4|d8SUB0.005
+10:10:10 autorun   submit rejected for WjgdkAXQ: submission rejected (failed checks / quota): {"is":{"checks":[{"name":"LOW_SHARPE","result":"PASS","limit":1.25,"value":2.05},{"name":"LOW_FITNESS","result":"PASS","limit":1.0,"value":1.53},{"name":"LOW_TURNOVER","result":"PASS","limit":0.01,"value":0.1854},{"name":"HIGH_TURNOVER","result":"PASS","limit":0.7,"value":0.1854},{"name":"CONCENTRAT
+  rej(corr) fit=1.53 LW60+anlrev+eps|w0.4|d8SUB0.005
+10:11:55 autorun   submit rejected for XgKLqaal: submission rejected (failed checks / quota): {"is":{"checks":[{"name":"LOW_SHARPE","result":"PASS","limit":1.25,"value":2.29},{"name":"LOW_FITNESS","result":"PASS","limit":1.0,"value":1.38},{"name":"LOW_TURNOVER","result":"PASS","limit":0.01,"value":0.3114},{"name":"HIGH_TURNOVER","result":"PASS","limit":0.7,"value":0.3114},{"name":"CONCENTRAT
+  rej(corr) fit=1.38 LW60+anlrev+pead|w0.4|d8SUB0.005
+10:15:27 autorun   submit rejected for xAnQXKbg: submission rejected (failed checks / quota): {"is":{"checks":[{"name":"LOW_SHARPE","result":"PASS","limit":1.25,"value":1.81},{"name":"LOW_FITNESS","result":"PASS","limit":1.0,"value":1.53},{"name":"LOW_TURNOVER","result":"PASS","limit":0.01,"value":0.1546},{"name":"HIGH_TURNOVER","result":"PASS","limit":0.7,"value":0.1546},{"name":"CONCENTRAT
+  rej(corr) fit=1.53 LW60+anlrev+cfeff|w0.4|d8SUB0.005
+10:15:42 autorun   submit rejected for le02JLw2: submission rejected (failed checks / quota): {"is":{"checks":[{"name":"LOW_SHARPE","result":"PASS","limit":1.25,"value":1.81},{"name":"LOW_FITNESS","result":"PASS","limit":1.0,"value":1.53},{"name":"LOW_TURNOVER","result":"PASS","limit":0.01,"value":0.1542},{"name":"HIGH_TURNOVER","result":"PASS","limit":0.7,"value":0.1542},{"name":"CONCENTRAT
+  rej(corr) fit=1.53 LW60+anlrev+earncert|w0.4|d8SUB0.005
+  ... tested=20 submitted=0 rej=14

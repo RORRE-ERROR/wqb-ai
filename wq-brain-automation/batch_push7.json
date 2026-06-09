@@ -1,0 +1,8 @@
+[
+  {"expr": "ts_zscore(abnormal_return_earnings_release, 22)", "decay": 0, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "PEAD-earnings-drift", "category": "model_orth"},
+  {"expr": "rank(change_in_eps_surprise)", "decay": 2, "neut": "SECTOR", "trunc": 0.01, "source": "eps-surprise", "category": "model_orth"},
+  {"expr": "-1 * rank(distress_risk_measure)", "decay": 6, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "distress-safety", "category": "model_orth"},
+  {"expr": "rank(cash_flow_return_on_invested_capital)", "decay": 6, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "cfroic-quality", "category": "model_orth"},
+  {"expr": "ts_zscore(consensus_analyst_rating, 60)", "decay": 4, "neut": "SECTOR", "trunc": 0.01, "source": "analyst-rating", "category": "model_orth"},
+  {"expr": "-1 * rank(coefficient_variation_fy1_eps)", "decay": 6, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "low-dispersion", "category": "model_orth"}
+]

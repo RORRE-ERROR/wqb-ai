@@ -1,0 +1,19 @@
+21:18:40 runner 11 expressions in batch, 11 fresh (after dedup vs state)
+21:18:41 brain Authenticated as thettunoakar.tom@gmail.com
+21:20:45 pipeline [KPLYX7K1] signed_power(rank(-1 * ts_corr(high, rank(volume), 5)) * rank(ts_std_dev(returns, 20)), 0.0027)  ->  sharpe=+0.650 fitness=+0.220 turnover=0.637 returns=+0.0728 margin=+0.00023 grade=INFERIOR
+21:21:36 pipeline [3qAYajjZ] signed_power(rank(-1 * ts_corr(open, volume, 10)) * rank(volume / adv20), 0.0027)  ->  sharpe=+1.260 fitness=+0.480 turnover=0.875 returns=+0.1263 margin=+0.00029 grade=INFERIOR
+21:23:27 pipeline [78dqarOO] signed_power(rank(-1 * ts_corr((high + low) / 2, volume, 10)) * rank(ts_rank(volume, 60)), 0.0027)  ->  sharpe=+0.770 fitness=+0.230 turnover=0.879 returns=+0.0812 margin=+0.00018 grade=INFERIOR
+21:24:42 pipeline [pw7JnwXj] signed_power((-1 * rank(ts_std_dev(high, 10))) * ts_corr(high, volume, 10), 0.0027)  ->  sharpe=+0.960 fitness=+0.300 turnover=0.413 returns=+0.0392 margin=+0.00019 grade=INFERIOR
+21:25:30 pipeline [XgKwkQlx] signed_power(rank(-1 * ts_covariance(rank(close), rank(volume), 5)) * rank(ts_rank(volume, 40)), 0.0027)  ->  sharpe=+0.870 fitness=+0.310 turnover=0.901 returns=+0.1124 margin=+0.00025 grade=INFERIOR
+21:27:06 pipeline [bl92NMeR] signed_power((-1 * rank(ts_std_dev(returns, 60))) * rank(volume / adv20), 0.0027)  ->  sharpe=-1.190 fitness=-0.540 turnover=0.704 returns=-0.1440 margin=-0.00041 grade=INFERIOR
+21:27:52 pipeline [rKW6bb28] signed_power(rank(-1 * ts_corr(low, rank(volume), 5)) * rank(volume / adv20), 0.0027)  ->  sharpe=+1.470 fitness=+0.490 turnover=0.952 returns=+0.1078 margin=+0.00023 grade=INFERIOR
+21:29:03 pipeline [zqWw5kjX] signed_power(rank(ts_mean(abs(returns) / (volume + 1), 20)) * rank(ts_std_dev(returns, 20)), 0.0027)  ->  sharpe=+0.170 fitness=+0.070 turnover=0.101 returns=+0.0218 margin=+0.00043 grade=INFERIOR
+21:29:25 pipeline [N1OWnQde] signed_power(rank(ts_delta(close, 120) / (ts_delay(close, 120) + 0.0001)) * rank(volume / adv20), 0.0027)  ->  sharpe=+0.750 fitness=+0.320 turnover=0.667 returns=+0.1231 margin=+0.00037 grade=INFERIOR
+21:31:01 pipeline [omYwnJxv] signed_power(-1 * ts_rank(ts_decay_linear(ts_corr(group_neutralize(vwap, industry), volume, 6), 12), 6) * rank(ts_rank(volume, 60)), 0.0027)  ->  sharpe=+0.190 fitness=+0.020 turnover=0.470 returns=+0.0053 margin=+0.00002 grade=INFERIOR
+21:33:13 pipeline [9qRPJzlo] signed_power(rank(ts_rank(volume, 32)) * rank(1 - ts_rank((close + high) - low, 16)) * rank(1 - ts_rank(returns, 32)), 0.0027)  ->  sharpe=+1.870 fitness=+0.670 turnover=1.160 returns=+0.1477 margin=+0.00026 grade=INFERIOR
+21:33:13 pipeline Fine-tuning 'signed_power(rank(ts_rank(volume, 32)) * rank(1 - ts_rank((close + high) - low, 16)) * rank(1 - ts_rank(returns, 32)), 0.0027)' across 27 setting combos
+21:34:59 pipeline   tune decay=0 neut=INDUSTRY trunc=0.08 -> sharpe=+1.870 fitness=+0.670 turnover=1.160 returns=+0.1477 margin=+0.00026 grade=INFERIOR
+21:35:37 pipeline   tune decay=0 neut=INDUSTRY trunc=0.05 -> sharpe=+1.860 fitness=+0.660 turnover=1.160 returns=+0.1469 margin=+0.00025 grade=INFERIOR
+21:38:26 pipeline   tune decay=0 neut=INDUSTRY trunc=0.1 -> sharpe=+1.870 fitness=+0.670 turnover=1.161 returns=+0.1482 margin=+0.00026 grade=INFERIOR
+21:39:51 pipeline   tune decay=0 neut=SUBINDUSTRY trunc=0.05 -> sharpe=+1.990 fitness=+0.680 turnover=1.173 returns=+0.1353 margin=+0.00023 grade=INFERIOR
+21:42:40 pipeline   tune decay=0 neut=SUBINDUSTRY trunc=0.1 -> sharpe=+1.990 fitness=+0.680 turnover=1.173 returns=+0.1366 margin=+0.00023 grade=INFERIOR

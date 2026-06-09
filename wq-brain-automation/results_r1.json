@@ -1,0 +1,531 @@
+{
+  "submitted_this_run": [],
+  "submitted_total": [],
+  "target": 10,
+  "results": [
+    {
+      "expression": "group_zscore(ts_delta(ebit, 250) / (ts_mean(capex, 250) + 0.0001), subindustry)",
+      "alpha_id": "vRmap1mv",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.72,
+      "fitness": 0.35,
+      "turnover": 0.0241,
+      "drawdown": 0.0522,
+      "returns": 0.0294,
+      "margin": 0.002444,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "LOW_SUB_UNIVERSE_SHARPE"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.1
+      },
+      "submitted": false
+    },
+    {
+      "expression": "group_zscore(ts_delta(ebit, 250) / (ts_mean(capex, 250) + 0.0001), subindustry)",
+      "alpha_id": "wpeX2qXd",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.72,
+      "fitness": 0.35,
+      "turnover": 0.0241,
+      "drawdown": 0.0522,
+      "returns": 0.0294,
+      "margin": 0.002444,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "LOW_SUB_UNIVERSE_SHARPE"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "group_zscore(anl4_afv4_cfps_mean / (bookvalue_ps + 0.0001), industry) - group_zscore((anl4_afv4_cfps_high - anl4_afv4_cfps_low) / (abs(anl4_afv4_cfps_mean) + 0.0001), industry)",
+      "alpha_id": "xAnX7WLw",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.42,
+      "fitness": 0.17,
+      "turnover": 0.0296,
+      "drawdown": 0.0725,
+      "returns": 0.0205,
+      "margin": 0.001382,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "LOW_SUB_UNIVERSE_SHARPE"
+      ],
+      "settings": {
+        "decay": 8,
+        "neutralization": "SUBINDUSTRY",
+        "truncation": 0.05
+      },
+      "submitted": false
+    },
+    {
+      "expression": "group_zscore(ts_delta((cashflow_op - capex) / (assets + 0.0001), 120), subindustry)",
+      "alpha_id": "xAnX5v2N",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.37,
+      "fitness": 0.13,
+      "turnover": 0.0569,
+      "drawdown": 0.1011,
+      "returns": 0.0152,
+      "margin": 0.000535,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.1
+      },
+      "submitted": false
+    },
+    {
+      "expression": "group_zscore(ts_delta((cashflow_op - capex) / (assets + 0.0001), 120), subindustry)",
+      "alpha_id": "xAnXVZmn",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.37,
+      "fitness": 0.13,
+      "turnover": 0.0569,
+      "drawdown": 0.1011,
+      "returns": 0.0152,
+      "margin": 0.000535,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "group_zscore(anl4_afv4_cfps_mean / (bookvalue_ps + 0.0001), industry) - group_zscore((anl4_afv4_cfps_high - anl4_afv4_cfps_low) / (abs(anl4_afv4_cfps_mean) + 0.0001), industry)",
+      "alpha_id": "WjgKok1k",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.28,
+      "fitness": 0.1,
+      "turnover": 0.0322,
+      "drawdown": 0.0724,
+      "returns": 0.0149,
+      "margin": 0.000924,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "LOW_SUB_UNIVERSE_SHARPE"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "group_zscore(ts_delta(ebit / (actual_sales_value_quarterly + 0.0001), 250), industry) - group_zscore(ts_delta(assets, 250) / (assets + 0.0001), industry)",
+      "alpha_id": "wpeX3ex1",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.24,
+      "fitness": 0.08,
+      "turnover": 0.0442,
+      "drawdown": 0.1899,
+      "returns": 0.0156,
+      "margin": 0.000706,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "LOW_SUB_UNIVERSE_SHARPE"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "group_zscore((cashflow_op - capex) / (assets + 0.0001), industry) + group_zscore(bookvalue_ps, industry)",
+      "alpha_id": "N1OkJqYw",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.18,
+      "fitness": 0.08,
+      "turnover": 0.0265,
+      "drawdown": 0.5683,
+      "returns": 0.027,
+      "margin": 0.002039,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "LOW_SUB_UNIVERSE_SHARPE"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "group_zscore(ts_delta(adj_net_income_avg, 60), subindustry) + group_zscore(ts_delta(actual_eps_value_quarterly, 90), subindustry) - group_zscore(adj_net_income_stddev / (abs(adj_net_income_median) + 0.0001), subindustry)",
+      "alpha_id": "pw7QxzRj",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.11,
+      "fitness": 0.03,
+      "turnover": 0.0997,
+      "drawdown": 0.2211,
+      "returns": 0.0081,
+      "margin": 0.000162,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "group_zscore(ebit / (assets + 0.0001), industry) + group_zscore((cashflow_op - capex) / (assets + 0.0001), industry) + group_zscore(ts_delta(adj_net_income_avg, 60), subindustry) - group_zscore(debt / (assets + 0.0001), industry)",
+      "alpha_id": "YPAX82gv",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": -0.15,
+      "fitness": -0.06,
+      "turnover": 0.0559,
+      "drawdown": 0.5174,
+      "returns": -0.0181,
+      "margin": -0.000649,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "LOW_SUB_UNIVERSE_SHARPE"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "group_zscore(cashflow_op / (ebitda + 0.0001), industry) - group_zscore(ts_mean(accrued_liabilities_total / (assets + 0.0001), 60), industry)",
+      "alpha_id": "omYQJQPl",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": -0.39,
+      "fitness": -0.16,
+      "turnover": 0.0209,
+      "drawdown": 0.2358,
+      "returns": -0.0223,
+      "margin": -0.002138,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "LOW_SUB_UNIVERSE_SHARPE"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "group_zscore(ts_delta(actual_eps_value_quarterly, 250), industry) - group_zscore(ts_std_dev(actual_eps_value_quarterly, 500), industry)",
+      "alpha_id": "6XEgZobE",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": -0.5,
+      "fitness": -0.26,
+      "turnover": 0.0492,
+      "drawdown": 0.219,
+      "returns": -0.0351,
+      "margin": -0.001428,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "LOW_SUB_UNIVERSE_SHARPE"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "group_zscore(-ts_delta(debt / (assets + 0.0001), 250), industry) + group_zscore(ts_delta(cash_st, 250) / (assets + 0.0001), industry)",
+      "alpha_id": "6XEgZj5G",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": -0.56,
+      "fitness": -0.33,
+      "turnover": 0.0507,
+      "drawdown": 0.3438,
+      "returns": -0.0438,
+      "margin": -0.001726,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "LOW_SUB_UNIVERSE_SHARPE"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "group_zscore(cashflow_op / (ebitda + 0.0001), industry) + group_zscore(current_ratio, industry)",
+      "alpha_id": "88LgVRVo",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": -0.84,
+      "fitness": -0.62,
+      "turnover": 0.0278,
+      "drawdown": 0.4424,
+      "returns": -0.0673,
+      "margin": -0.004839,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    }
+  ],
+  "near_misses": [
+    {
+      "expression": "group_zscore(ts_delta(ebit, 250) / (ts_mean(capex, 250) + 0.0001), subindustry)",
+      "alpha_id": "vRmap1mv",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.72,
+      "fitness": 0.35,
+      "turnover": 0.0241,
+      "drawdown": 0.0522,
+      "returns": 0.0294,
+      "margin": 0.002444,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "LOW_SUB_UNIVERSE_SHARPE"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.1
+      },
+      "submitted": false
+    },
+    {
+      "expression": "group_zscore(ts_delta(ebit, 250) / (ts_mean(capex, 250) + 0.0001), subindustry)",
+      "alpha_id": "wpeX2qXd",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.72,
+      "fitness": 0.35,
+      "turnover": 0.0241,
+      "drawdown": 0.0522,
+      "returns": 0.0294,
+      "margin": 0.002444,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "LOW_SUB_UNIVERSE_SHARPE"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "group_zscore(anl4_afv4_cfps_mean / (bookvalue_ps + 0.0001), industry) - group_zscore((anl4_afv4_cfps_high - anl4_afv4_cfps_low) / (abs(anl4_afv4_cfps_mean) + 0.0001), industry)",
+      "alpha_id": "xAnX7WLw",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.42,
+      "fitness": 0.17,
+      "turnover": 0.0296,
+      "drawdown": 0.0725,
+      "returns": 0.0205,
+      "margin": 0.001382,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "LOW_SUB_UNIVERSE_SHARPE"
+      ],
+      "settings": {
+        "decay": 8,
+        "neutralization": "SUBINDUSTRY",
+        "truncation": 0.05
+      },
+      "submitted": false
+    },
+    {
+      "expression": "group_zscore(ts_delta((cashflow_op - capex) / (assets + 0.0001), 120), subindustry)",
+      "alpha_id": "xAnX5v2N",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.37,
+      "fitness": 0.13,
+      "turnover": 0.0569,
+      "drawdown": 0.1011,
+      "returns": 0.0152,
+      "margin": 0.000535,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.1
+      },
+      "submitted": false
+    },
+    {
+      "expression": "group_zscore(ts_delta((cashflow_op - capex) / (assets + 0.0001), 120), subindustry)",
+      "alpha_id": "xAnXVZmn",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.37,
+      "fitness": 0.13,
+      "turnover": 0.0569,
+      "drawdown": 0.1011,
+      "returns": 0.0152,
+      "margin": 0.000535,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "group_zscore(anl4_afv4_cfps_mean / (bookvalue_ps + 0.0001), industry) - group_zscore((anl4_afv4_cfps_high - anl4_afv4_cfps_low) / (abs(anl4_afv4_cfps_mean) + 0.0001), industry)",
+      "alpha_id": "WjgKok1k",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.28,
+      "fitness": 0.1,
+      "turnover": 0.0322,
+      "drawdown": 0.0724,
+      "returns": 0.0149,
+      "margin": 0.000924,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "LOW_SUB_UNIVERSE_SHARPE"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "group_zscore(ts_delta(ebit / (actual_sales_value_quarterly + 0.0001), 250), industry) - group_zscore(ts_delta(assets, 250) / (assets + 0.0001), industry)",
+      "alpha_id": "wpeX3ex1",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.24,
+      "fitness": 0.08,
+      "turnover": 0.0442,
+      "drawdown": 0.1899,
+      "returns": 0.0156,
+      "margin": 0.000706,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "LOW_SUB_UNIVERSE_SHARPE"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "group_zscore((cashflow_op - capex) / (assets + 0.0001), industry) + group_zscore(bookvalue_ps, industry)",
+      "alpha_id": "N1OkJqYw",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.18,
+      "fitness": 0.08,
+      "turnover": 0.0265,
+      "drawdown": 0.5683,
+      "returns": 0.027,
+      "margin": 0.002039,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "LOW_SUB_UNIVERSE_SHARPE"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    }
+  ]
+}

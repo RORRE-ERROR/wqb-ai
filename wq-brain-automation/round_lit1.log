@@ -1,0 +1,181 @@
+19:33:05 runner 30 expressions in batch, 30 fresh (after dedup vs state)
+19:33:06 brain Authenticated as thettunoakar.tom@gmail.com
+19:34:26 pipeline [3qAYbZ9O] -1 * ts_corr(rank(open), rank(volume), 10)  ->  sharpe=+0.140 fitness=+0.010 turnover=0.476 returns=+0.0051 margin=+0.00002 grade=INFERIOR
+19:34:54 pipeline [pw7JXg3q] -1 * rank(ts_covariance(rank(close), rank(volume), 5))  ->  sharpe=+0.690 fitness=+0.140 turnover=0.643 returns=+0.0264 margin=+0.00008 grade=INFERIOR
+19:35:22 pipeline [LLRbW16L] -1 * ts_corr(open, volume, 10)  ->  sharpe=+0.860 fitness=+0.260 turnover=0.482 returns=+0.0443 margin=+0.00018 grade=INFERIOR
+19:37:00 pipeline [3qAYbA0Z] (-1 * rank(ts_delta(returns, 3))) * ts_corr(open, volume, 10)  ->  sharpe=+0.750 fitness=+0.160 turnover=0.884 returns=+0.0413 margin=+0.00009 grade=INFERIOR
+19:37:38 pipeline [A13JW77E] -1 * rank(ts_covariance(rank(high), rank(volume), 5))  ->  sharpe=+0.710 fitness=+0.150 turnover=0.653 returns=+0.0276 margin=+0.00009 grade=INFERIOR
+19:39:36 pipeline [9qRPvdz9] -1 * ts_corr(high, rank(volume), 5)  ->  sharpe=+1.270 fitness=+0.340 turnover=0.735 returns=+0.0521 margin=+0.00014 grade=INFERIOR
+19:39:40 pipeline [RRrZ3lXn] (-1 * rank(ts_std_dev(high, 10))) * ts_corr(high, volume, 10)  ->  sharpe=+0.910 fitness=+0.320 turnover=0.454 returns=+0.0562 margin=+0.00025 grade=INFERIOR
+19:40:25 pipeline [N1OWw2rq] -1 * (ts_delta(ts_corr(high, volume, 5), 5) * rank(ts_std_dev(close, 20)))  ->  sharpe=+0.870 fitness=+0.180 turnover=0.823 returns=+0.0361 margin=+0.00009 grade=INFERIOR
+19:42:12 pipeline [XgKwQgxz] ts_rank(volume / adv20, 20) * ts_rank(-1 * ts_delta(close, 7), 8)  ->  sharpe=+1.640 fitness=+0.560 turnover=0.940 returns=+0.1109 margin=+0.00024 grade=INFERIOR
+19:42:40 pipeline [d5Q8VXEg] scale((ts_corr(adv20, low, 5) + ((high + low) / 2)) - close)  ->  sharpe=+0.710 fitness=+0.150 turnover=1.117 returns=+0.0480 margin=+0.00009 grade=INFERIOR
+19:42:52 pipeline [88Lk99jo] -1 * (rank(ts_sum(ts_delay(close, 5), 20) / 20) * ts_corr(close, volume, 2) * rank(ts_corr(ts_sum(close, 5), ts_sum(close, 20), 2)))  ->  sharpe=+0.450 fitness=+0.040 turnover=1.224 returns=+0.0119 margin=+0.00002 grade=INFERIOR
+19:45:33 pipeline [N1OWmOm8] sqrt(high * low) - vwap  ->  sharpe=+1.210 fitness=+0.300 turnover=1.377 returns=+0.0874 margin=+0.00013 grade=INFERIOR
+19:46:21 pipeline [pw7JrN63] scale((ts_sum(close, 7) / 7) - close) + 20 * scale(ts_corr(vwap, ts_delay(close, 5), 230))  ->  sharpe=+1.490 fitness=+1.030 turnover=0.290 returns=+0.1377 margin=+0.00095 grade=AVERAGE
+19:46:37 brain simulate failed for '(rank(ts_corr(close, ts_sum(adv30, 37), 15)) < rank(ts_corr(rank((high * 0.0262) + (vwap * 0.9738)), rank(volume), 11))) * -1': simulation failed: Attempted to use unknown variable "adv30". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+19:46:37 pipeline [—] (rank(ts_corr(close, ts_sum(adv30, 37), 15)) < rank(ts_corr(rank((high * 0.0262) + (vwap * 0.9738)), rank(volume), 11))) * -1  ->  ERROR: simulation failed: Attempted to use unknown variable "adv30". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+19:46:48 brain simulate failed for 'rank(ts_corr(vwap, volume, 4)) < rank(ts_corr(rank(low), rank(adv50), 12))': simulation failed: Attempted to use unknown variable "adv50". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+19:46:48 pipeline [—] rank(ts_corr(vwap, volume, 4)) < rank(ts_corr(rank(low), rank(adv50), 12))  ->  ERROR: simulation failed: Attempted to use unknown variable "adv50". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+19:46:54 brain simulate failed for 'power(rank(ts_corr(ts_sum((low * 0.3522) + (vwap * 0.6478), 20), ts_sum(adv40, 20), 7)), rank(ts_corr(rank(vwap), rank(volume), 6)))': simulation failed: Attempted to use unknown variable "adv40". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+19:46:54 pipeline [—] power(rank(ts_corr(ts_sum((low * 0.3522) + (vwap * 0.6478), 20), ts_sum(adv40, 20), 7)), rank(ts_corr(rank(vwap), rank(volume), 6)))  ->  ERROR: simulation failed: Attempted to use unknown variable "adv40". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+19:49:04 pipeline [akO2Zgw1] (-1 * ((low - close) * power(open, 5))) / ((low - high) * power(close, 5))  ->  sharpe=+1.610 fitness=+0.470 turnover=1.371 returns=+0.1147 margin=+0.00017 grade=INFERIOR
+19:49:13 brain simulate failed for 'power(rank(ts_corr((high * 0.8767) + (close * 0.1233), adv30, 9)), rank(ts_corr(ts_rank((high + low) / 2, 3), ts_rank(volume, 10), 7)))': simulation failed: Attempted to use unknown variable "adv30". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+19:49:13 pipeline [—] power(rank(ts_corr((high * 0.8767) + (close * 0.1233), adv30, 9)), rank(ts_corr(ts_rank((high + low) / 2, 3), ts_rank(volume, 10), 7)))  ->  ERROR: simulation failed: Attempted to use unknown variable "adv30". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+19:49:19 brain simulate failed for 'min(rank(ts_decay_linear((rank(open) + rank(low)) - (rank(high) + rank(close)), 8)), ts_rank(ts_decay_linear(ts_corr(ts_rank(close, 8), ts_rank(adv60, 20), 8), 6), 3))': simulation failed: Attempted to use unknown variable "adv60". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+19:49:19 pipeline [—] min(rank(ts_decay_linear((rank(open) + rank(low)) - (rank(high) + rank(close)), 8)), ts_rank(ts_decay_linear(ts_corr(ts_rank(close, 8), ts_rank(adv60, 20), 8), 6), 3))  ->  ERROR: simulation failed: Attempted to use unknown variable "adv60". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+19:49:25 brain simulate failed for '(rank(ts_corr(ts_sum((high + low) / 2, 19), ts_sum(adv60, 19), 8)) < rank(ts_corr(low, volume, 6))) * -1': simulation failed: Attempted to use unknown variable "adv60". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+19:49:25 pipeline [—] (rank(ts_corr(ts_sum((high + low) / 2, 19), ts_sum(adv60, 19), 8)) < rank(ts_corr(low, volume, 6))) * -1  ->  ERROR: simulation failed: Attempted to use unknown variable "adv60". <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+19:49:42 pipeline [akO2Z0AW] (rank(ts_delay((high - low) / (ts_sum(close, 5) / 5), 2)) * rank(rank(volume))) / (((high - low) / (ts_sum(close, 5) / 5)) / (vwap - close))  ->  sharpe=+1.050 fitness=+0.250 turnover=1.438 returns=+0.0818 margin=+0.00011 grade=INFERIOR
+19:49:43 brain simulate failed for '-1 * ts_rank(ts_decay_linear(ts_corr(group_neutralize(vwap, industry), volume, 4), 16), 8)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+19:49:43 pipeline [—] -1 * ts_rank(ts_decay_linear(ts_corr(group_neutralize(vwap, industry), volume, 4), 16), 8)  ->  ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+19:49:43 brain simulate failed for '(2.21 * rank(ts_corr((close - open), ts_delay(volume, 1), 15))) + (0.7 * rank(open - close)) + (0.73 * rank(ts_rank(ts_delay(-1 * returns, 6), 5))) + rank(abs(ts_corr(vwap, adv20, 6))) + (0.6 * rank(((ts_sum(close, 200) / 200) - open) * (close - open)))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+19:49:43 pipeline [—] (2.21 * rank(ts_corr((close - open), ts_delay(volume, 1), 15))) + (0.7 * rank(open - close)) + (0.73 * rank(ts_rank(ts_delay(-1 * returns, 6), 5))) + rank(abs(ts_corr(vwap, adv20, 6))) + (0.6 * rank(((ts_sum(close, 200) / 200) - open) * (close - open)))  ->  ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+19:49:43 brain simulate failed for 'group_zscore((actual_sales_value_annual - cogs) / (assets + 0.0001), industry)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+19:49:43 pipeline [—] group_zscore((actual_sales_value_annual - cogs) / (assets + 0.0001), industry)  ->  ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+19:49:44 brain simulate failed for '-1 * group_zscore((ebit - cashflow_op) / (assets + 0.0001), industry)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+19:49:44 pipeline [—] -1 * group_zscore((ebit - cashflow_op) / (assets + 0.0001), industry)  ->  ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+19:49:44 brain simulate failed for '-1 * group_zscore(ts_delta(assets, 250) / (ts_delay(assets, 250) + 0.0001), industry)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+19:49:44 pipeline [—] -1 * group_zscore(ts_delta(assets, 250) / (ts_delay(assets, 250) + 0.0001), industry)  ->  ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+19:49:44 brain simulate failed for 'group_zscore(cashflow_op / (assets + 0.0001), industry) - 0.5 * group_zscore(debt / (assets + 0.0001), industry)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+19:49:44 pipeline [—] group_zscore(cashflow_op / (assets + 0.0001), industry) - 0.5 * group_zscore(debt / (assets + 0.0001), industry)  ->  ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+19:49:44 brain simulate failed for '-1 * group_zscore(capex / (cashflow_op + 0.0001), industry)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+19:49:44 pipeline [—] -1 * group_zscore(capex / (cashflow_op + 0.0001), industry)  ->  ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+19:51:03 pipeline [bl925kEM] ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))  ->  sharpe=+1.820 fitness=+0.710 turnover=1.070 returns=+0.1630 margin=+0.00030 grade=INFERIOR
+19:52:10 pipeline [88Lkdgmv] -1 * ts_rank(ts_decay_linear(ts_corr(group_neutralize(vwap, sector), volume, 4), 8), 6)  ->  sharpe=+0.030 fitness=+0.000 turnover=0.596 returns=+0.0009 margin=+0.00000 grade=INFERIOR
+19:52:10 pipeline Fine-tuning 'scale((ts_sum(close, 7) / 7) - close) + 20 * scale(ts_corr(vwap, ts_delay(close, 5), 230))' across 27 setting combos
+19:54:59 pipeline   tune decay=0 neut=INDUSTRY trunc=0.08 -> sharpe=+1.490 fitness=+1.030 turnover=0.290 returns=+0.1377 margin=+0.00095 grade=AVERAGE
+19:56:01 pipeline   tune decay=0 neut=INDUSTRY trunc=0.05 -> sharpe=+1.480 fitness=+1.040 turnover=0.282 returns=+0.1389 margin=+0.00098 grade=AVERAGE
+19:56:05 pipeline   tune decay=0 neut=INDUSTRY trunc=0.1 -> sharpe=+1.490 fitness=+1.010 turnover=0.295 returns=+0.1362 margin=+0.00092 grade=AVERAGE
+19:58:13 pipeline   tune decay=0 neut=SUBINDUSTRY trunc=0.05 -> sharpe=+1.470 fitness=+0.970 turnover=0.287 returns=+0.1239 margin=+0.00086 grade=INFERIOR
+19:58:30 pipeline   tune decay=0 neut=SUBINDUSTRY trunc=0.1 -> sharpe=+1.470 fitness=+0.940 turnover=0.300 returns=+0.1214 margin=+0.00081 grade=INFERIOR
+19:59:08 pipeline   tune decay=0 neut=SUBINDUSTRY trunc=0.08 -> sharpe=+1.470 fitness=+0.950 turnover=0.295 returns=+0.1227 margin=+0.00083 grade=INFERIOR
+20:01:25 pipeline   tune decay=0 neut=MARKET trunc=0.08 -> sharpe=+1.450 fitness=+1.240 turnover=0.266 returns=+0.1935 margin=+0.00145 grade=AVERAGE
+20:01:34 pipeline   tune decay=0 neut=MARKET trunc=0.05 -> sharpe=+1.430 fitness=+1.230 turnover=0.260 returns=+0.1924 margin=+0.00148 grade=AVERAGE
+20:02:31 pipeline   tune decay=0 neut=MARKET trunc=0.1 -> sharpe=+1.450 fitness=+1.230 turnover=0.271 returns=+0.1938 margin=+0.00143 grade=AVERAGE
+20:04:47 pipeline   tune decay=4 neut=INDUSTRY trunc=0.05 -> sharpe=+1.440 fitness=+1.320 turnover=0.161 returns=+0.1348 margin=+0.00168 grade=AVERAGE
+20:06:09 pipeline   tune decay=4 neut=INDUSTRY trunc=0.1 -> sharpe=+1.420 fitness=+1.240 turnover=0.172 returns=+0.1302 margin=+0.00151 grade=AVERAGE
+20:06:47 pipeline   tune decay=4 neut=INDUSTRY trunc=0.08 -> sharpe=+1.430 fitness=+1.270 turnover=0.167 returns=+0.1323 margin=+0.00158 grade=AVERAGE
+20:07:11 pipeline   tune decay=4 neut=SUBINDUSTRY trunc=0.05 -> sharpe=+1.450 fitness=+1.250 turnover=0.165 returns=+0.1226 margin=+0.00148 grade=AVERAGE
+20:09:45 pipeline   tune decay=4 neut=SUBINDUSTRY trunc=0.1 -> sharpe=+1.430 fitness=+1.170 turnover=0.176 returns=+0.1189 margin=+0.00135 grade=AVERAGE
+20:10:27 pipeline   tune decay=4 neut=MARKET trunc=0.05 -> sharpe=+1.350 fitness=+1.500 turnover=0.146 returns=+0.1810 margin=+0.00248 grade=AVERAGE
+20:13:20 pipeline   tune decay=4 neut=MARKET trunc=0.08 -> sharpe=+1.350 fitness=+1.480 turnover=0.151 returns=+0.1804 margin=+0.00239 grade=AVERAGE
+20:16:13 brain simulate failed for 'scale((ts_sum(close, 7) / 7) - close) + 20 * scale(ts_corr(vwap, ts_delay(close, 5), 230))': simulation timed out
+20:16:13 pipeline   tune decay=4 neut=SUBINDUSTRY trunc=0.08 -> ERROR: simulation timed out
+20:16:13 brain simulate failed for 'scale((ts_sum(close, 7) / 7) - close) + 20 * scale(ts_corr(vwap, ts_delay(close, 5), 230))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:16:13 pipeline   tune decay=8 neut=INDUSTRY trunc=0.08 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:16:13 brain simulate failed for 'scale((ts_sum(close, 7) / 7) - close) + 20 * scale(ts_corr(vwap, ts_delay(close, 5), 230))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:16:13 pipeline   tune decay=8 neut=INDUSTRY trunc=0.1 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:16:13 brain simulate failed for 'scale((ts_sum(close, 7) / 7) - close) + 20 * scale(ts_corr(vwap, ts_delay(close, 5), 230))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:16:13 pipeline   tune decay=8 neut=SUBINDUSTRY trunc=0.05 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:16:14 brain simulate failed for 'scale((ts_sum(close, 7) / 7) - close) + 20 * scale(ts_corr(vwap, ts_delay(close, 5), 230))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:16:14 pipeline   tune decay=8 neut=SUBINDUSTRY trunc=0.08 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:16:14 brain simulate failed for 'scale((ts_sum(close, 7) / 7) - close) + 20 * scale(ts_corr(vwap, ts_delay(close, 5), 230))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:16:14 pipeline   tune decay=8 neut=SUBINDUSTRY trunc=0.1 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:16:14 brain simulate failed for 'scale((ts_sum(close, 7) / 7) - close) + 20 * scale(ts_corr(vwap, ts_delay(close, 5), 230))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:16:14 pipeline   tune decay=8 neut=MARKET trunc=0.05 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:16:14 brain simulate failed for 'scale((ts_sum(close, 7) / 7) - close) + 20 * scale(ts_corr(vwap, ts_delay(close, 5), 230))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:16:14 pipeline   tune decay=8 neut=MARKET trunc=0.08 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:16:15 brain simulate failed for 'scale((ts_sum(close, 7) / 7) - close) + 20 * scale(ts_corr(vwap, ts_delay(close, 5), 230))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:16:15 pipeline   tune decay=8 neut=MARKET trunc=0.1 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:17:02 pipeline   tune decay=8 neut=INDUSTRY trunc=0.05 -> sharpe=+1.390 fitness=+1.420 turnover=0.111 returns=+0.1309 margin=+0.00236 grade=AVERAGE
+20:20:30 brain simulate failed for 'scale((ts_sum(close, 7) / 7) - close) + 20 * scale(ts_corr(vwap, ts_delay(close, 5), 230))': simulation timed out
+20:20:30 pipeline   tune decay=4 neut=MARKET trunc=0.1 -> ERROR: simulation timed out
+20:20:30 pipeline Fine-tuning 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))' across 27 setting combos
+20:20:32 brain simulate failed for 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:32 pipeline   tune decay=0 neut=INDUSTRY trunc=0.05 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:32 brain simulate failed for 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:32 pipeline   tune decay=0 neut=SUBINDUSTRY trunc=0.05 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:32 brain simulate failed for 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:32 pipeline   tune decay=0 neut=SUBINDUSTRY trunc=0.08 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:33 brain simulate failed for 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:33 pipeline   tune decay=0 neut=SUBINDUSTRY trunc=0.1 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:33 brain simulate failed for 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:33 pipeline   tune decay=0 neut=MARKET trunc=0.05 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:33 brain simulate failed for 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:33 pipeline   tune decay=0 neut=MARKET trunc=0.08 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:33 brain simulate failed for 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:33 pipeline   tune decay=0 neut=MARKET trunc=0.1 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:34 brain simulate failed for 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:34 pipeline   tune decay=4 neut=INDUSTRY trunc=0.05 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:34 brain simulate failed for 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:34 pipeline   tune decay=4 neut=INDUSTRY trunc=0.08 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:34 brain simulate failed for 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:34 pipeline   tune decay=4 neut=INDUSTRY trunc=0.1 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:34 brain simulate failed for 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:35 pipeline   tune decay=4 neut=SUBINDUSTRY trunc=0.05 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:35 brain simulate failed for 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:35 pipeline   tune decay=4 neut=SUBINDUSTRY trunc=0.08 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:35 brain simulate failed for 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:35 pipeline   tune decay=4 neut=SUBINDUSTRY trunc=0.1 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:35 brain simulate failed for 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:35 pipeline   tune decay=4 neut=MARKET trunc=0.05 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:36 brain simulate failed for 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:36 pipeline   tune decay=4 neut=MARKET trunc=0.08 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:36 brain simulate failed for 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:36 pipeline   tune decay=4 neut=MARKET trunc=0.1 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:36 brain simulate failed for 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:36 pipeline   tune decay=8 neut=INDUSTRY trunc=0.05 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:37 brain simulate failed for 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:37 pipeline   tune decay=8 neut=INDUSTRY trunc=0.08 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:37 brain simulate failed for 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:37 pipeline   tune decay=8 neut=INDUSTRY trunc=0.1 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:37 brain simulate failed for 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:37 pipeline   tune decay=8 neut=SUBINDUSTRY trunc=0.05 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:37 brain simulate failed for 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:37 pipeline   tune decay=8 neut=SUBINDUSTRY trunc=0.08 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:38 brain simulate failed for 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:38 pipeline   tune decay=8 neut=SUBINDUSTRY trunc=0.1 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:38 brain simulate failed for 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:38 pipeline   tune decay=8 neut=MARKET trunc=0.05 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:38 brain simulate failed for 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:38 pipeline   tune decay=8 neut=MARKET trunc=0.08 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:38 brain simulate failed for 'ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:20:38 pipeline   tune decay=8 neut=MARKET trunc=0.1 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:22:49 pipeline   tune decay=0 neut=INDUSTRY trunc=0.1 -> sharpe=+1.820 fitness=+0.710 turnover=1.070 returns=+0.1630 margin=+0.00030 grade=INFERIOR
+20:23:33 pipeline   tune decay=0 neut=INDUSTRY trunc=0.08 -> sharpe=+1.820 fitness=+0.710 turnover=1.070 returns=+0.1630 margin=+0.00030 grade=INFERIOR
+20:23:33 pipeline Fine-tuning 'ts_rank(volume / adv20, 20) * ts_rank(-1 * ts_delta(close, 7), 8)' across 27 setting combos
+20:25:32 pipeline   tune decay=0 neut=INDUSTRY trunc=0.1 -> sharpe=+1.640 fitness=+0.560 turnover=0.940 returns=+0.1109 margin=+0.00024 grade=INFERIOR
+20:25:55 pipeline   tune decay=0 neut=INDUSTRY trunc=0.08 -> sharpe=+1.640 fitness=+0.560 turnover=0.940 returns=+0.1109 margin=+0.00024 grade=INFERIOR
+20:26:03 pipeline   tune decay=0 neut=INDUSTRY trunc=0.05 -> sharpe=+1.640 fitness=+0.560 turnover=0.940 returns=+0.1108 margin=+0.00024 grade=INFERIOR
+20:27:10 pipeline   tune decay=0 neut=SUBINDUSTRY trunc=0.05 -> sharpe=+1.620 fitness=+0.510 turnover=0.977 returns=+0.0969 margin=+0.00020 grade=INFERIOR
+20:27:17 pipeline   tune decay=0 neut=SUBINDUSTRY trunc=0.1 -> sharpe=+1.610 fitness=+0.510 turnover=0.977 returns=+0.0968 margin=+0.00020 grade=INFERIOR
+20:28:48 pipeline   tune decay=0 neut=SUBINDUSTRY trunc=0.08 -> sharpe=+1.620 fitness=+0.510 turnover=0.977 returns=+0.0969 margin=+0.00020 grade=INFERIOR
+20:30:04 pipeline   tune decay=0 neut=MARKET trunc=0.05 -> sharpe=+1.300 fitness=+0.490 turnover=0.890 returns=+0.1275 margin=+0.00029 grade=INFERIOR
+20:31:09 pipeline   tune decay=0 neut=MARKET trunc=0.08 -> sharpe=+1.300 fitness=+0.490 turnover=0.890 returns=+0.1275 margin=+0.00029 grade=INFERIOR
+20:32:48 pipeline   tune decay=4 neut=INDUSTRY trunc=0.05 -> sharpe=+1.560 fitness=+0.730 turnover=0.511 returns=+0.1116 margin=+0.00044 grade=INFERIOR
+20:34:49 pipeline   tune decay=4 neut=INDUSTRY trunc=0.1 -> sharpe=+1.560 fitness=+0.730 turnover=0.511 returns=+0.1116 margin=+0.00044 grade=INFERIOR
+20:36:12 pipeline   tune decay=4 neut=SUBINDUSTRY trunc=0.05 -> sharpe=+1.560 fitness=+0.670 turnover=0.523 returns=+0.0975 margin=+0.00037 grade=INFERIOR
+20:38:51 brain simulate failed for 'ts_rank(volume / adv20, 20) * ts_rank(-1 * ts_delta(close, 7), 8)': simulation timed out
+20:38:51 pipeline   tune decay=0 neut=MARKET trunc=0.1 -> ERROR: simulation timed out
+20:38:51 brain simulate failed for 'ts_rank(volume / adv20, 20) * ts_rank(-1 * ts_delta(close, 7), 8)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:38:51 pipeline   tune decay=4 neut=SUBINDUSTRY trunc=0.1 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:38:51 brain simulate failed for 'ts_rank(volume / adv20, 20) * ts_rank(-1 * ts_delta(close, 7), 8)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:38:51 pipeline   tune decay=4 neut=MARKET trunc=0.05 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:38:52 brain simulate failed for 'ts_rank(volume / adv20, 20) * ts_rank(-1 * ts_delta(close, 7), 8)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:38:52 pipeline   tune decay=4 neut=MARKET trunc=0.08 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:38:52 brain simulate failed for 'ts_rank(volume / adv20, 20) * ts_rank(-1 * ts_delta(close, 7), 8)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:38:52 pipeline   tune decay=4 neut=MARKET trunc=0.1 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:38:52 brain simulate failed for 'ts_rank(volume / adv20, 20) * ts_rank(-1 * ts_delta(close, 7), 8)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:38:52 pipeline   tune decay=8 neut=INDUSTRY trunc=0.05 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:38:52 brain simulate failed for 'ts_rank(volume / adv20, 20) * ts_rank(-1 * ts_delta(close, 7), 8)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:38:52 pipeline   tune decay=8 neut=INDUSTRY trunc=0.08 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:38:53 brain simulate failed for 'ts_rank(volume / adv20, 20) * ts_rank(-1 * ts_delta(close, 7), 8)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:38:53 pipeline   tune decay=8 neut=INDUSTRY trunc=0.1 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:38:53 brain simulate failed for 'ts_rank(volume / adv20, 20) * ts_rank(-1 * ts_delta(close, 7), 8)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:38:53 pipeline   tune decay=8 neut=SUBINDUSTRY trunc=0.05 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:38:53 brain simulate failed for 'ts_rank(volume / adv20, 20) * ts_rank(-1 * ts_delta(close, 7), 8)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:38:53 pipeline   tune decay=8 neut=SUBINDUSTRY trunc=0.08 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:38:53 brain simulate failed for 'ts_rank(volume / adv20, 20) * ts_rank(-1 * ts_delta(close, 7), 8)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:38:53 pipeline   tune decay=8 neut=SUBINDUSTRY trunc=0.1 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:38:58 pipeline   tune decay=4 neut=SUBINDUSTRY trunc=0.08 -> sharpe=+1.560 fitness=+0.670 turnover=0.523 returns=+0.0975 margin=+0.00037 grade=INFERIOR
+20:38:59 brain simulate failed for 'ts_rank(volume / adv20, 20) * ts_rank(-1 * ts_delta(close, 7), 8)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:38:59 pipeline   tune decay=8 neut=MARKET trunc=0.08 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:38:59 brain simulate failed for 'ts_rank(volume / adv20, 20) * ts_rank(-1 * ts_delta(close, 7), 8)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:38:59 pipeline   tune decay=8 neut=MARKET trunc=0.1 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+20:41:13 brain simulate failed for 'ts_rank(volume / adv20, 20) * ts_rank(-1 * ts_delta(close, 7), 8)': simulation timed out
+20:41:13 pipeline   tune decay=4 neut=INDUSTRY trunc=0.08 -> ERROR: simulation timed out
+20:41:55 pipeline   tune decay=8 neut=MARKET trunc=0.05 -> sharpe=+1.050 fitness=+0.560 turnover=0.377 returns=+0.1085 margin=+0.00057 grade=INFERIOR
+20:42:04 autorun   e7r8Jd7J failed submission checks ['SELF_CORRELATION'] (likely correlation) — skip
+20:42:14 autorun   pw7JrN63 failed submission checks ['SELF_CORRELATION'] (likely correlation) — skip
+20:42:14 runner Round done. Submitted this run: 0 ([]). Total submitted: 0/20.

@@ -1,0 +1,5 @@
+[
+  {"expr": "0.5 * rank(ts_rank(volume, 80) * (1 - ts_rank((close + high) - low, 30)) * (1 - ts_rank(returns, 80))) + 0.25 * rank(change_in_eps_surprise) + 0.25 * rank(-1 * ts_zscore(abnormal_return_earnings_release, 22))", "decay": 8, "neut": "SUBINDUSTRY", "trunc": 0.005, "source": "ens-LW80+eps+pead", "category": "ensemble"},
+  {"expr": "0.45 * rank(ts_rank(volume, 60) * (1 - ts_rank((close + high) - low, 20)) * (1 - ts_rank(returns, 60))) + 0.3 * rank(change_in_eps_surprise) + 0.25 * rank(-1 * ts_zscore(abnormal_return_earnings_release, 22))", "decay": 8, "neut": "SUBINDUSTRY", "trunc": 0.005, "source": "ens-LW45+eps30+pead", "category": "ensemble"},
+  {"expr": "0.5 * rank(ts_rank(volume, 60) * (1 - ts_rank((close + high) - low, 20)) * (1 - ts_rank(returns, 60))) + 0.25 * rank(change_in_eps_surprise) + 0.25 * rank(-1 * ts_zscore(abnormal_return_earnings_release, 60))", "decay": 8, "neut": "MARKET", "trunc": 0.005, "source": "ens-LW+eps+pead60-MKT", "category": "ensemble"}
+]

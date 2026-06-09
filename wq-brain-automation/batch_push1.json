@@ -1,0 +1,5 @@
+[
+  {"expr": "hump(ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32)), hump=0.005)", "decay": 6, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "comp35-hump", "category": "pv_mom"},
+  {"expr": "hump(ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32)), hump=0.01)", "decay": 6, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "comp35-hump", "category": "pv_mom"},
+  {"expr": "hump(ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32)), hump=0.02)", "decay": 8, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "comp35-hump", "category": "pv_mom"}
+]

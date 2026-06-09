@@ -1,0 +1,5 @@
+[
+  {"expr": "0.4 * rank(ts_rank(volume, 60) * (1 - ts_rank((close + high) - low, 20)) * (1 - ts_rank(returns, 60))) + 0.3 * rank(-1 * fscore_bfl_momentum) + 0.3 * rank(-1 * earnings_certainty_rank_derivative)", "decay": 8, "neut": "SUBINDUSTRY", "trunc": 0.005, "source": "ens-LW+mom+earncert", "category": "ensemble"},
+  {"expr": "0.4 * rank(ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))) + 0.3 * rank(-1 * composite_factor_score_derivative) + 0.3 * rank(-1 * fscore_bfl_quality)", "decay": 8, "neut": "SUBINDUSTRY", "trunc": 0.005, "source": "ens-CMP32+comp+qual", "category": "ensemble"},
+  {"expr": "0.35 * rank(ts_rank(volume, 60) * (1 - ts_rank((close + high) - low, 20)) * (1 - ts_rank(returns, 60))) + 0.35 * rank(ts_rank(volume, 20) * (1 - ts_rank((close + high) - low, 10)) * (1 - ts_rank(returns, 20))) + 0.3 * rank(-1 * cashflow_efficiency_rank_derivative)", "decay": 8, "neut": "SUBINDUSTRY", "trunc": 0.005, "source": "ens-dual+cfeff", "category": "ensemble"}
+]

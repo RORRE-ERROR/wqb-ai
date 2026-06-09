@@ -1,0 +1,16 @@
+{
+  "expressions": [
+    "group_zscore(ebit / (assets + 0.0001), industry) + group_zscore(cashflow_op / (ebitda + 0.0001), industry) - group_zscore(debt / (assets + 0.0001), industry)",
+    "group_zscore(ebit / (assets + 0.0001), industry) + group_zscore((cashflow_op - capex) / (assets + 0.0001), industry) + group_zscore(ts_delta(adj_net_income_avg, 60), subindustry) - group_zscore(debt / (assets + 0.0001), industry)",
+    "group_zscore(ts_delta(adj_net_income_avg, 60), subindustry) + group_zscore(ts_delta(actual_eps_value_quarterly, 90), subindustry) - group_zscore(adj_net_income_stddev / (abs(adj_net_income_median) + 0.0001), subindustry)",
+    "group_zscore(ts_delta(ebit / (actual_sales_value_quarterly + 0.0001), 250), industry) - group_zscore(ts_delta(assets, 250) / (assets + 0.0001), industry)",
+    "group_zscore(-ts_delta(debt / (assets + 0.0001), 250), industry) + group_zscore(ts_delta(cash_st, 250) / (assets + 0.0001), industry)",
+    "group_zscore(ts_delta(actual_eps_value_quarterly, 250), industry) - group_zscore(ts_std_dev(actual_eps_value_quarterly, 500), industry)",
+    "group_zscore(cashflow_op / (ebitda + 0.0001), industry) + group_zscore(current_ratio, industry)",
+    "group_zscore(ts_delta((cashflow_op - capex) / (assets + 0.0001), 120), subindustry)",
+    "group_zscore(anl4_afv4_cfps_mean / (bookvalue_ps + 0.0001), industry) - group_zscore((anl4_afv4_cfps_high - anl4_afv4_cfps_low) / (abs(anl4_afv4_cfps_mean) + 0.0001), industry)",
+    "group_zscore(ts_delta(ebit, 250) / (ts_mean(capex, 250) + 0.0001), subindustry)",
+    "group_zscore((cashflow_op - capex) / (assets + 0.0001), industry) + group_zscore(bookvalue_ps, industry)",
+    "group_zscore(cashflow_op / (ebitda + 0.0001), industry) - group_zscore(ts_mean(accrued_liabilities_total / (assets + 0.0001), 60), industry)"
+  ]
+}

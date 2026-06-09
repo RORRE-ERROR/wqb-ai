@@ -1,0 +1,287 @@
+{
+  "region": "USA",
+  "universe": "TOP3000",
+  "delay": 1,
+  "fields": [
+    {
+      "id": "assets",
+      "desc": "Assets - Total",
+      "dataset": "fundamental6"
+    },
+    {
+      "id": "assets_curr",
+      "desc": "Current Assets - Total",
+      "dataset": "fundamental6"
+    },
+    {
+      "id": "bookvalue_ps",
+      "desc": "Book Value Per Share",
+      "dataset": "fundamental6"
+    },
+    {
+      "id": "capex",
+      "desc": "Capital Expenditures",
+      "dataset": "fundamental6"
+    },
+    {
+      "id": "cash",
+      "desc": "Cash",
+      "dataset": "fundamental6"
+    },
+    {
+      "id": "cash_st",
+      "desc": "Cash and Short-Term Investments",
+      "dataset": "fundamental6"
+    },
+    {
+      "id": "cashflow",
+      "desc": "Cashflow (Annual)",
+      "dataset": "fundamental6"
+    },
+    {
+      "id": "cashflow_dividends",
+      "desc": "Cash Dividends (Cash Flow)",
+      "dataset": "fundamental6"
+    },
+    {
+      "id": "cashflow_fin",
+      "desc": "Financing Activities - Net Cash Flow",
+      "dataset": "fundamental6"
+    },
+    {
+      "id": "cashflow_invst",
+      "desc": "Investing Activities - Net Cash Flow",
+      "dataset": "fundamental6"
+    },
+    {
+      "id": "cashflow_op",
+      "desc": "Operating Activities - Net Cash Flow",
+      "dataset": "fundamental6"
+    },
+    {
+      "id": "cogs",
+      "desc": "Cost of Goods Sold",
+      "dataset": "fundamental6"
+    },
+    {
+      "id": "current_ratio",
+      "desc": "Current Ratio",
+      "dataset": "fundamental6"
+    },
+    {
+      "id": "debt",
+      "desc": "Debt",
+      "dataset": "fundamental6"
+    },
+    {
+      "id": "debt_lt",
+      "desc": "Long-Term Debt - Total",
+      "dataset": "fundamental6"
+    },
+    {
+      "id": "debt_st",
+      "desc": "Debt in Current Liabilities",
+      "dataset": "fundamental6"
+    },
+    {
+      "id": "depre_amort",
+      "desc": "Depreciation and Amortization - Total",
+      "dataset": "fundamental6"
+    },
+    {
+      "id": "ebit",
+      "desc": "Earnings Before Interest and Taxes",
+      "dataset": "fundamental6"
+    },
+    {
+      "id": "ebitda",
+      "desc": "Earnings Before Interest",
+      "dataset": "fundamental6"
+    },
+    {
+      "id": "employee",
+      "desc": "Employees",
+      "dataset": "fundamental6"
+    },
+    {
+      "id": "accrued_liabilities_total",
+      "desc": "Total amount of accrued liabilities.",
+      "dataset": "fundamental2"
+    },
+    {
+      "id": "accrued_liabilities_total_2",
+      "desc": "Total amount of liabilities that have been incurred but not yet paid.",
+      "dataset": "fundamental2"
+    },
+    {
+      "id": "accumulated_amortization_customer_intangibles",
+      "desc": "Total accumulated amortization for customer-related finite-lived intangible assets.",
+      "dataset": "fundamental2"
+    },
+    {
+      "id": "accumulated_amortization_customer_intangibles_2",
+      "desc": "Total amortization recorded for customer-related finite-lived intangible assets.",
+      "dataset": "fundamental2"
+    },
+    {
+      "id": "accumulated_amortization_finite_intangibles",
+      "desc": "Total amortization recorded for finite-lived intangible assets.",
+      "dataset": "fundamental2"
+    },
+    {
+      "id": "accumulated_depreciation_depletion_amortization_ppne",
+      "desc": "Total accumulated depreciation, depletion, and amortization for property, plant, and equipment.",
+      "dataset": "fundamental2"
+    },
+    {
+      "id": "accumulated_oci_net_of_tax_value",
+      "desc": "Accumulated other comprehensive income or loss after tax adjustments.",
+      "dataset": "fundamental2"
+    },
+    {
+      "id": "acquired_cash_equivalents_business_combination",
+      "desc": "Cash and equivalents acquired in a business combination.",
+      "dataset": "fundamental2"
+    },
+    {
+      "id": "acquired_finite_intangible_assets",
+      "desc": "Finite-lived intangible assets acquired during the period.",
+      "dataset": "fundamental2"
+    },
+    {
+      "id": "acquired_finite_intangible_assets_total",
+      "desc": "Total value of finite-lived intangible assets acquired.",
+      "dataset": "fundamental2"
+    },
+    {
+      "id": "acquired_goodwill_value",
+      "desc": "Value of goodwill acquired in a business combination.",
+      "dataset": "fundamental2"
+    },
+    {
+      "id": "acquired_intangible_avg_useful_life",
+      "desc": "Weighted average useful life of acquired finite-lived intangible assets.",
+      "dataset": "fundamental2"
+    },
+    {
+      "id": "acquired_property_equipment_value",
+      "desc": "Value of property, plant, and equipment acquired in a business combination.",
+      "dataset": "fundamental2"
+    },
+    {
+      "id": "acquisition_assets_property_plant_equipment",
+      "desc": "Property, plant, and equipment assets acquired in a business combination.",
+      "dataset": "fundamental2"
+    },
+    {
+      "id": "acquisition_goodwill_amount",
+      "desc": "Amount of goodwill acquired in a business combination.",
+      "dataset": "fundamental2"
+    },
+    {
+      "id": "acquisition_identifiable_assets_recognized",
+      "desc": "Recognized identifiable assets acquired in a business combination.",
+      "dataset": "fundamental2"
+    },
+    {
+      "id": "acquisition_liabilities_assumed",
+      "desc": "Liabilities assumed in a business combination.",
+      "dataset": "fundamental2"
+    },
+    {
+      "id": "acquisition_proforma_revenue",
+      "desc": "Pro forma revenue from business acquisitions.",
+      "dataset": "fundamental2"
+    },
+    {
+      "id": "acquisition_related_costs_expense",
+      "desc": "Costs incurred that are directly related to a business combination acquisition.",
+      "dataset": "fundamental2"
+    },
+    {
+      "id": "acquisition_related_expenses",
+      "desc": "Costs incurred in relation to business combinations and acquisitions.",
+      "dataset": "fundamental2"
+    },
+    {
+      "id": "actual_cashflow_per_share_value_quarterly",
+      "desc": "Cash Flow Per Share - actual value for the quarter",
+      "dataset": "analyst4"
+    },
+    {
+      "id": "actual_dividend_value_quarterly",
+      "desc": "Dividend - Actual value for the quarter",
+      "dataset": "analyst4"
+    },
+    {
+      "id": "actual_eps_value_quarterly",
+      "desc": "Earnings Per Share (Income Statement/Per Share) (Actual)",
+      "dataset": "analyst4"
+    },
+    {
+      "id": "actual_sales_value_annual",
+      "desc": "Sales - Actual Value",
+      "dataset": "analyst4"
+    },
+    {
+      "id": "actual_sales_value_quarterly",
+      "desc": "Sales - Value in financial services income statement (in millions)",
+      "dataset": "analyst4"
+    },
+    {
+      "id": "actuals_value_currency_code",
+      "desc": "Pricing Currency where the security trades",
+      "dataset": "analyst4"
+    },
+    {
+      "id": "adj_net_income_avg",
+      "desc": "Average adjusted net profit, excluding non-recurring items, for the period.",
+      "dataset": "analyst4"
+    },
+    {
+      "id": "adj_net_income_median",
+      "desc": "Median adjusted net profit, excluding non-recurring items, for the period.",
+      "dataset": "analyst4"
+    },
+    {
+      "id": "adj_net_income_stddev",
+      "desc": "Standard deviation of adjusted net profit estimates, excluding non-recurring items.",
+      "dataset": "analyst4"
+    },
+    {
+      "id": "anl4_adjusted_netincome_ft",
+      "desc": "Adjusted net income - forecast type (revision/new/...)",
+      "dataset": "analyst4"
+    },
+    {
+      "id": "anl4_af_cfps_value",
+      "desc": "Cash Flow Per Share - Actual Value",
+      "dataset": "analyst4"
+    },
+    {
+      "id": "anl4_af_div_value",
+      "desc": "Dividend - Actual value",
+      "dataset": "analyst4"
+    },
+    {
+      "id": "anl4_af_eps_value",
+      "desc": "Earnings Per Share - Actual Value",
+      "dataset": "analyst4"
+    },
+    {
+      "id": "anl4_afv4_cfps_high",
+      "desc": "Cash Flow Per Share - The highest estimation for the annual forecast",
+      "dataset": "analyst4"
+    },
+    {
+      "id": "anl4_afv4_cfps_low",
+      "desc": "Cash Flow Per Share - The lowest estimation for the upcoming fiscal year",
+      "dataset": "analyst4"
+    },
+    {
+      "id": "anl4_afv4_cfps_mean",
+      "desc": "Cash Flow Per Share - average of estimations for the annual frequency",
+      "dataset": "analyst4"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+[
+  {"expr": "0.4 * rank(-1 * composite_factor_score_derivative) + 0.3 * rank(-1 * analyst_revision_rank_derivative) + 0.3 * rank(-1 * fscore_bfl_momentum)", "decay": 6, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "ens-pureM16-a", "category": "model_ens"},
+  {"expr": "0.5 * rank(-1 * composite_factor_score_derivative) + 0.5 * rank(-1 * earnings_certainty_rank_derivative)", "decay": 6, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "ens-pureM16-b", "category": "model_ens"},
+  {"expr": "0.4 * rank(-1 * composite_factor_score_derivative) + 0.3 * rank(-1 * cashflow_efficiency_rank_derivative) + 0.3 * rank(-1 * fscore_bfl_quality)", "decay": 6, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "ens-pureM16-c", "category": "model_ens"}
+]

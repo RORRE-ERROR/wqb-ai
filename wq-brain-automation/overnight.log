@@ -1,0 +1,189 @@
+21:47:21 brain Authenticated as thettunoakar.tom@gmail.com
+21:47:21 overnight Pool: 81 candidate base signals. Target 50 submitted by 08:00.
+21:47:22 overnight Starting from 1 live alphas.
+21:47:22 overnight ── [corr open/vol d5] 8 settings | 1/50 submitted | 613 min left ──
+21:49:29 overnight    d0 MARKET t0.08 -> sharpe=+0.540 fitness=+0.120 turnover=0.737 returns=+0.0345 margin=+0.00009 grade=INFERIOR
+21:51:02 overnight    d0 INDUSTRY t0.08 -> sharpe=+0.880 fitness=+0.190 turnover=0.751 returns=+0.0366 margin=+0.00010 grade=INFERIOR
+21:51:36 overnight    d4 INDUSTRY t0.08 -> sharpe=+0.830 fitness=+0.220 turnover=0.497 returns=+0.0360 margin=+0.00015 grade=INFERIOR
+21:53:33 overnight    d8 INDUSTRY t0.08 -> sharpe=+0.860 fitness=+0.280 turnover=0.365 returns=+0.0394 margin=+0.00022 grade=INFERIOR
+21:54:41 overnight    d4 MARKET t0.08 -> sharpe=+0.470 fitness=+0.120 turnover=0.494 returns=+0.0320 margin=+0.00013 grade=INFERIOR
+21:55:30 overnight    d8 MARKET t0.08 -> sharpe=+0.590 fitness=+0.200 turnover=0.364 returns=+0.0421 margin=+0.00023 grade=INFERIOR
+21:57:16 overnight    d12 MARKET t0.08 -> sharpe=+0.700 fitness=+0.290 turnover=0.301 returns=+0.0521 margin=+0.00035 grade=INFERIOR
+21:58:56 brain Authenticated as thettunoakar.tom@gmail.com
+21:58:56 overnight Pool: 81 candidate base signals. Target 50 submitted by 08:00.
+21:58:57 overnight Starting from 1 live alphas.
+21:58:57 overnight ── [corr open/vol d5] 8 settings | 1/50 submitted | 601 min left ──
+22:01:03 overnight    d0 INDUSTRY t0.08 -> sharpe=+0.880 fitness=+0.190 turnover=0.751 returns=+0.0366 margin=+0.00010 grade=INFERIOR
+22:02:10 overnight    d0 MARKET t0.08 -> sharpe=+0.540 fitness=+0.120 turnover=0.737 returns=+0.0345 margin=+0.00009 grade=INFERIOR
+22:02:54 overnight    d4 INDUSTRY t0.08 -> sharpe=+0.830 fitness=+0.220 turnover=0.497 returns=+0.0360 margin=+0.00015 grade=INFERIOR
+22:03:57 overnight    d4 MARKET t0.08 -> sharpe=+0.470 fitness=+0.120 turnover=0.494 returns=+0.0320 margin=+0.00013 grade=INFERIOR
+22:05:07 overnight    d8 INDUSTRY t0.08 -> sharpe=+0.860 fitness=+0.280 turnover=0.365 returns=+0.0394 margin=+0.00022 grade=INFERIOR
+22:05:57 overnight    d8 MARKET t0.08 -> sharpe=+0.590 fitness=+0.200 turnover=0.364 returns=+0.0421 margin=+0.00023 grade=INFERIOR
+22:09:37 overnight    d12 INDUSTRY t0.08 -> sharpe=+0.970 fitness=+0.380 turnover=0.301 returns=+0.0462 margin=+0.00031 grade=INFERIOR
+22:10:19 overnight    d12 MARKET t0.08 -> sharpe=+0.700 fitness=+0.290 turnover=0.301 returns=+0.0521 margin=+0.00035 grade=INFERIOR
+22:10:19 overnight ── [corr close/vol d5] 8 settings | 1/50 submitted | 590 min left ──
+22:12:42 brain Authenticated as thettunoakar.tom@gmail.com
+22:12:42 overnight Pool: 105 candidate base signals. Target 50 submitted by 08:00.
+22:12:42 overnight Starting from 1 live alphas.
+22:12:42 overnight ── [mr-ma w5] 8 settings | 1/50 submitted | 587 min left ──
+22:15:00 overnight    d0 MARKET t0.08 -> sharpe=+1.260 fitness=+0.630 turnover=0.800 returns=+0.1976 margin=+0.00049 grade=INFERIOR
+22:15:10 overnight    d0 INDUSTRY t0.08 -> sharpe=+1.140 fitness=+0.450 turnover=0.796 returns=+0.1247 margin=+0.00031 grade=INFERIOR
+22:16:15 overnight    d4 INDUSTRY t0.08 -> sharpe=+1.130 fitness=+0.550 turnover=0.497 returns=+0.1175 margin=+0.00047 grade=INFERIOR
+22:17:07 overnight    d4 MARKET t0.08 -> sharpe=+1.160 fitness=+0.700 turnover=0.501 returns=+0.1800 margin=+0.00072 grade=INFERIOR
+22:18:48 overnight    d8 INDUSTRY t0.08 -> sharpe=+1.110 fitness=+0.650 turnover=0.351 returns=+0.1191 margin=+0.00068 grade=INFERIOR
+22:19:01 overnight    d8 MARKET t0.08 -> sharpe=+1.060 fitness=+0.730 turnover=0.352 returns=+0.1687 margin=+0.00096 grade=INFERIOR
+===== run_forever started Jumaat 05 Jun 2026 10:37:46  +08 target=50 until=11:00 =====
+22:37:48 brain Authenticated as thettunoakar.tom@gmail.com
+22:40:12 overnight space OK: USA/TOP3000/d1
+22:42:13 overnight space OK: USA/TOP1000/d1
+22:44:06 overnight space OK: USA/TOP500/d1
+22:46:21 overnight space OK: USA/TOP3000/d0
+22:48:25 overnight space OK: USA/TOP1000/d0
+22:52:05 overnight space OK: USA/TOP200/d1
+22:52:07 brain simulate failed for 'rank(close)': submit failed HTTP 400: {"settings":{"region":["Region GLB is not available."]}}
+22:52:07 overnight space SKIP: GLB/TOP3000/d1 (submit failed HTTP 400: {"settings":{"region":["Region GLB i)
+22:52:09 brain simulate failed for 'rank(close)': submit failed HTTP 400: {"settings":{"region":["Region GLB is not available."]}}
+22:52:09 overnight space SKIP: GLB/MINVOL1M/d1 (submit failed HTTP 400: {"settings":{"region":["Region GLB i)
+22:52:12 brain simulate failed for 'rank(close)': submit failed HTTP 400: {"settings":{"region":["Region GLB is not available."],"universe":["Universe TOP1200 is not available for instrument type EQUITY and region GLB."]}}
+22:52:12 overnight space SKIP: GLB/TOP1200/d1 (submit failed HTTP 400: {"settings":{"region":["Region GLB i)
+22:52:18 brain simulate failed for 'rank(close)': submit failed HTTP 400: {"settings":{"region":["Region EUR is not available."]}}
+22:52:18 overnight space SKIP: EUR/TOP2500/d1 (submit failed HTTP 400: {"settings":{"region":["Region EUR i)
+22:52:20 brain simulate failed for 'rank(close)': submit failed HTTP 400: {"settings":{"region":["Region EUR is not available."]}}
+22:52:20 overnight space SKIP: EUR/TOP1200/d1 (submit failed HTTP 400: {"settings":{"region":["Region EUR i)
+22:52:22 brain simulate failed for 'rank(close)': submit failed HTTP 400: {"settings":{"region":["Region EUR is not available."]}}
+22:52:22 overnight space SKIP: EUR/TOP800/d1 (submit failed HTTP 400: {"settings":{"region":["Region EUR i)
+22:52:25 brain simulate failed for 'rank(close)': submit failed HTTP 400: {"settings":{"region":["Region ASI is not available."]}}
+22:52:25 overnight space SKIP: ASI/MINVOL1M/d1 (submit failed HTTP 400: {"settings":{"region":["Region ASI i)
+22:52:27 brain simulate failed for 'rank(close)': submit failed HTTP 400: {"settings":{"region":["Region ASI is not available."],"universe":["Universe TOP1500 is not available for instrument type EQUITY and region ASI."]}}
+22:52:27 overnight space SKIP: ASI/TOP1500/d1 (submit failed HTTP 400: {"settings":{"region":["Region ASI i)
+22:52:29 brain simulate failed for 'rank(close)': submit failed HTTP 400: {"settings":{"region":["Region ASI is not available."],"universe":["Universe TOP2500 is not available for instrument type EQUITY and region ASI."]}}
+22:52:29 overnight space SKIP: ASI/TOP2500/d1 (submit failed HTTP 400: {"settings":{"region":["Region ASI i)
+22:52:32 brain simulate failed for 'rank(close)': submit failed HTTP 400: {"settings":{"region":["Region CHN is not available."]}}
+22:52:32 overnight space SKIP: CHN/TOP2000U/d1 (submit failed HTTP 400: {"settings":{"region":["Region CHN i)
+22:52:34 brain simulate failed for 'rank(close)': submit failed HTTP 400: {"settings":{"region":["Region JPN is not available."]}}
+22:52:34 overnight space SKIP: JPN/TOP1600/d1 (submit failed HTTP 400: {"settings":{"region":["Region JPN i)
+22:52:36 brain simulate failed for 'rank(close)': submit failed HTTP 400: {"settings":{"region":["Region JPN is not available."]}}
+22:52:36 overnight space SKIP: JPN/TOP1200/d1 (submit failed HTTP 400: {"settings":{"region":["Region JPN i)
+22:52:38 brain simulate failed for 'rank(close)': submit failed HTTP 400: {"settings":{"region":["Region HKG is not available."]}}
+22:52:38 overnight space SKIP: HKG/TOP800/d1 (submit failed HTTP 400: {"settings":{"region":["Region HKG i)
+22:52:41 brain simulate failed for 'rank(close)': submit failed HTTP 400: {"settings":{"region":["Region KOR is not available."]}}
+22:52:41 overnight space SKIP: KOR/TOP600/d1 (submit failed HTTP 400: {"settings":{"region":["Region KOR i)
+22:52:43 brain simulate failed for 'rank(close)': submit failed HTTP 400: {"settings":{"region":["Region TWN is not available."]}}
+22:52:43 overnight space SKIP: TWN/TOP500/d1 (submit failed HTTP 400: {"settings":{"region":["Region TWN i)
+22:52:45 brain simulate failed for 'rank(close)': submit failed HTTP 400: {"settings":{"region":["Region AMR is not available."]}}
+22:52:45 overnight space SKIP: AMR/TOP600/d1 (submit failed HTTP 400: {"settings":{"region":["Region AMR i)
+22:52:47 overnight Validated 6 spaces -> spaces.json
+22:52:47 overnight Pool: 137 bases x 6 spaces ([('USA', 'TOP3000', 1), ('USA', 'TOP1000', 1), ('USA', 'TOP500', 1), ('USA', 'TOP3000', 0), ('USA', 'TOP1000', 0), ('USA', 'TOP200', 1)]). Target 50 by 11:00.
+22:52:47 overnight Starting from 1 live alphas.
+22:52:47 overnight ── [mr-ma w5] in USA/TOP3000/d1 | 1/50 submitted | 727 min left ──
+===== overnight.py exited (code 143) at Jumaat 05 Jun 2026 10:54:08  +08; resuming in 90s =====
+22:55:40 brain Authenticated as thettunoakar.tom@gmail.com
+22:55:40 overnight Loaded 6 validated spaces from spaces.json
+22:55:40 overnight Pool: 157 bases x 6 spaces ([('USA', 'TOP3000', 1), ('USA', 'TOP1000', 1), ('USA', 'TOP500', 1), ('USA', 'TOP3000', 0), ('USA', 'TOP1000', 0), ('USA', 'TOP200', 1)]). Target 50 by 11:00.
+22:55:40 overnight Starting from 1 live alphas.
+22:55:40 overnight ── [jglazar ebit/capex] in USA/TOP3000/d1 | 1/50 submitted | 724 min left ──
+23:11:11 overnight ── [jglazar ebit/capex] in USA/TOP1000/d1 | 1/50 submitted | 709 min left ──
+23:26:58 overnight ── [jglazar ebit/capex] in USA/TOP500/d1 | 1/50 submitted | 693 min left ──
+23:42:30 overnight ── [jglazar ebit/capex] in USA/TOP3000/d0 | 1/50 submitted | 677 min left ──
+23:55:47 overnight ── [jglazar ebit/capex] in USA/TOP1000/d0 | 1/50 submitted | 664 min left ──
+00:09:12 overnight ── [jglazar ebit/capex] in USA/TOP200/d1 | 1/50 submitted | 651 min left ──
+===== overnight.py exited (code 143) at Sabtu 06 Jun 2026 12:11:03  +08; resuming in 90s =====
+00:12:34 brain Authenticated as thettunoakar.tom@gmail.com
+00:12:34 overnight Loaded 6 validated spaces from spaces.json
+00:12:34 overnight Pool: 157 bases x 6 spaces ([('USA', 'TOP3000', 1), ('USA', 'TOP1000', 1), ('USA', 'TOP500', 1), ('USA', 'TOP3000', 0), ('USA', 'TOP1000', 0), ('USA', 'TOP200', 1)]). Target 50 by 11:00.
+00:12:35 overnight Starting from 1 live alphas.
+00:12:35 overnight ── [mr-ma w5] in USA/TOP3000/d1 | 1/50 submitted | 647 min left ──
+00:30:14 brain simulate failed for 'scale((ts_sum(close, 5) / 5) - close)': simulation timed out
+00:30:14 overnight ── [mr-ma w5] in USA/TOP1000/d1 | 1/50 submitted | 630 min left ──
+===== overnight.py exited (code 143) at Sabtu 06 Jun 2026 12:35:17  +08; resuming in 90s =====
+00:36:49 brain Authenticated as thettunoakar.tom@gmail.com
+00:36:49 overnight Loaded 6 validated spaces from spaces.json
+00:36:49 overnight Pool: 157 bases x 6 spaces ([('USA', 'TOP3000', 1), ('USA', 'TOP1000', 1), ('USA', 'TOP500', 1), ('USA', 'TOP3000', 0), ('USA', 'TOP1000', 0), ('USA', 'TOP200', 1)]). Target 50 by 11:00.
+00:36:49 overnight Starting from 1 live alphas.
+00:36:49 overnight ── [mr-ma w5] in USA/TOP3000/d1 | 1/50 submitted | 623 min left ──
+00:36:49 overnight ── [mr-ma w5] in USA/TOP1000/d1 | 1/50 submitted | 623 min left ──
+00:46:58 overnight    ~close (sh=1.18 fit=0.58 turn=0.81) -> refining mr-ma w5
+01:02:46 overnight ── [mr-ma w5] in USA/TOP500/d1 | 1/50 submitted | 597 min left ──
+===== overnight.py exited (code 143) at Sabtu 06 Jun 2026 01:08:44  +08; resuming in 90s =====
+01:10:16 brain Authenticated as thettunoakar.tom@gmail.com
+01:10:16 overnight Loaded 6 validated spaces from spaces.json
+01:10:16 overnight Pool: 157 bases x 6 spaces ([('USA', 'TOP3000', 1), ('USA', 'TOP1000', 1), ('USA', 'TOP500', 1), ('USA', 'TOP3000', 0), ('USA', 'TOP1000', 0), ('USA', 'TOP200', 1)]). Target 50 by 11:00.
+01:10:17 overnight Starting from 1 live alphas.
+01:10:17 overnight ── [comp35 w32] in USA/TOP3000/d1 | 1/50 submitted | 590 min left ──
+===== overnight.py exited (code 143) at Sabtu 06 Jun 2026 01:16:03  +08; resuming in 90s =====
+01:17:35 brain Authenticated as thettunoakar.tom@gmail.com
+01:17:35 overnight Loaded 6 validated spaces from spaces.json
+01:17:35 overnight Pool: 157 bases x 6 spaces ([('USA', 'TOP3000', 1), ('USA', 'TOP1000', 1), ('USA', 'TOP500', 1), ('USA', 'TOP3000', 0), ('USA', 'TOP1000', 0), ('USA', 'TOP200', 1)]). Target 50 by 11:00.
+01:17:35 overnight Starting from 1 live alphas.
+01:17:35 overnight ── [comp35 w32] in USA/TOP3000/d1 | 1/50 submitted | 582 min left ──
+01:27:00 overnight    ~close (sh=1.48 fit=0.95 turn=0.29) -> refining comp35 w32
+01:27:05 brain simulate failed for 'hump(ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32)), 0.005)': simulation failed: Invalid number of inputs : 2, should be exactly 1 input(s). <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+01:27:07 brain simulate failed for 'hump(ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32)), 0.01)': simulation failed: Invalid number of inputs : 2, should be exactly 1 input(s). <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+01:27:11 brain simulate failed for 'hump(ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32)), 0.02)': simulation failed: Invalid number of inputs : 2, should be exactly 1 input(s). <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+01:27:13 brain simulate failed for 'hump(ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32)), 0.01)': simulation failed: Invalid number of inputs : 2, should be exactly 1 input(s). <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+01:29:17 brain simulate failed for 'hump(vector_neut(ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32)), scale((ts_sum(close, 7) / 7) - close)), 0.01)': simulation failed: Invalid number of inputs : 2, should be exactly 1 input(s). <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages>
+===== overnight.py exited (code 143) at Sabtu 06 Jun 2026 01:36:36  +08; resuming in 90s =====
+01:38:07 brain Authenticated as thettunoakar.tom@gmail.com
+01:38:07 overnight Loaded 6 validated spaces from spaces.json
+01:38:07 overnight Pool: 157 bases x 6 spaces ([('USA', 'TOP3000', 1), ('USA', 'TOP1000', 1), ('USA', 'TOP500', 1), ('USA', 'TOP3000', 0), ('USA', 'TOP1000', 0), ('USA', 'TOP200', 1)]). Target 50 by 11:00.
+01:38:08 overnight Starting from 1 live alphas.
+01:38:08 overnight ── [comp35 w32] in USA/TOP3000/d1 | 1/50 submitted | 562 min left ──
+01:38:08 overnight    ~close (sh=1.48 fit=0.95 turn=0.29) -> refining comp35 w32
+01:57:12 overnight ── [comp35 w32] in USA/TOP1000/d1 | 1/50 submitted | 543 min left ──
+===== overnight.py exited (code 143) at Sabtu 06 Jun 2026 01:57:58  +08; resuming in 90s =====
+01:59:30 brain Authenticated as thettunoakar.tom@gmail.com
+01:59:30 overnight Loaded 6 validated spaces from spaces.json
+01:59:30 overnight STREAMING: 157 bases x 6 spaces, cap=2. Target 50 by 11:00.
+01:59:30 overnight Starting from 1 live alphas.
+02:00:30 overnight pending=8 | submitted=1/50 | 539 min left
+02:01:01 overnight pending=15 | submitted=1/50 | 539 min left
+===== run_forever started Sabtu 06 Jun 2026 02:01:37  +08 target=50 until=11:00 =====
+02:01:39 brain Authenticated as thettunoakar.tom@gmail.com
+02:01:39 overnight Loaded 6 validated spaces from spaces.json
+02:01:39 overnight STREAMING: 157 bases x 6 spaces, cap=3. Target 50 by 11:00.
+02:01:39 overnight Starting from 1 live alphas.
+02:01:40 brain 429 concurrency cap; backing off 5s (attempt 1)
+02:01:41 brain 429 concurrency cap; backing off 5s (attempt 1)
+02:01:46 brain 429 concurrency cap; backing off 10s (attempt 2)
+02:01:46 brain 429 concurrency cap; backing off 10s (attempt 2)
+02:01:56 brain 429 concurrency cap; backing off 15s (attempt 3)
+02:02:11 brain 429 concurrency cap; backing off 20s (attempt 4)
+02:02:32 brain 429 concurrency cap; backing off 25s (attempt 5)
+02:02:39 overnight pending=15 | submitted=1/50 | 537 min left
+02:02:57 brain 429 concurrency cap; backing off 30s (attempt 6)
+02:03:28 brain 429 concurrency cap; backing off 35s (attempt 7)
+02:03:37 overnight pending=14 | submitted=1/50 | 536 min left
+02:04:10 overnight pending=13 | submitted=1/50 | 536 min left
+02:05:10 overnight pending=13 | submitted=1/50 | 535 min left
+02:06:01 overnight pending=12 | submitted=1/50 | 534 min left
+02:06:42 overnight pending=19 | submitted=1/50 | 533 min left
+02:07:42 overnight pending=19 | submitted=1/50 | 532 min left
+02:08:00 overnight pending=18 | submitted=1/50 | 532 min left
+02:08:19 overnight pending=17 | submitted=1/50 | 532 min left
+02:08:29 overnight    ~close [comp35 w32 in USA/TOP1000/d1] sh=1.20 fit=0.92 -> refining
+02:08:29 overnight pending=31 | submitted=1/50 | 532 min left
+02:09:29 overnight pending=31 | submitted=1/50 | 531 min left
+02:10:08 overnight pending=30 | submitted=1/50 | 530 min left
+02:10:36 overnight pending=29 | submitted=1/50 | 529 min left
+02:11:04 overnight pending=28 | submitted=1/50 | 529 min left
+02:12:02 overnight pending=27 | submitted=1/50 | 528 min left
+02:13:02 overnight pending=27 | submitted=1/50 | 527 min left
+02:13:08 overnight pending=26 | submitted=1/50 | 527 min left
+02:14:08 overnight pending=26 | submitted=1/50 | 526 min left
+02:14:26 overnight pending=25 | submitted=1/50 | 526 min left
+02:15:10 overnight pending=24 | submitted=1/50 | 525 min left
+02:15:19 overnight    ~close [comp35 w32 in USA/TOP500/d1] sh=1.15 fit=0.85 -> refining
+02:15:19 overnight pending=38 | submitted=1/50 | 525 min left
+02:16:19 overnight pending=38 | submitted=1/50 | 524 min left
+02:16:42 overnight pending=37 | submitted=1/50 | 523 min left
+02:17:34 overnight pending=36 | submitted=1/50 | 522 min left
+02:17:43 overnight pending=35 | submitted=1/50 | 522 min left
+02:18:43 overnight pending=35 | submitted=1/50 | 521 min left
+02:19:11 overnight pending=34 | submitted=1/50 | 521 min left
+02:19:52 overnight pending=33 | submitted=1/50 | 520 min left
+02:20:01 overnight pending=32 | submitted=1/50 | 520 min left
+02:21:01 overnight pending=32 | submitted=1/50 | 519 min left
+02:21:40 overnight pending=31 | submitted=1/50 | 518 min left
+02:22:15 overnight pending=30 | submitted=1/50 | 518 min left
+02:22:16 overnight    ~close [comp35 w32 in USA/TOP3000/d0] sh=1.17 fit=0.69 -> refining
+02:22:16 overnight pending=44 | submitted=1/50 | 518 min left

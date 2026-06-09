@@ -1,0 +1,112 @@
+17:19:02 runner 12 expressions in batch, 12 fresh (after dedup vs state)
+17:19:03 brain Authenticated as thettunoakar.tom@gmail.com
+17:19:05 brain simulate failed for 'group_zscore(ebit / (assets + 0.0001), industry) + group_zscore(cashflow_op / (ebitda + 0.0001), industry) - group_zscore(debt / (assets + 0.0001), industry)': ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+17:19:05 pipeline [—] group_zscore(ebit / (assets + 0.0001), industry) + group_zscore(cashflow_op / (ebitda + 0.0001), industry) - group_zscore(debt / (assets + 0.0001), industry)  ->  ERROR: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+17:20:58 pipeline [pw7QxzRj] group_zscore(ts_delta(adj_net_income_avg, 60), subindustry) + group_zscore(ts_delta(actual_eps_value_quarterly, 90), subindustry) - group_zscore(adj_net_income_stddev / (abs(adj_net_income_median) + 0.0001), subindustry)  ->  sharpe=+0.110 fitness=+0.030 turnover=0.100 returns=+0.0081 margin=+0.00016 grade=INFERIOR
+17:21:20 pipeline [YPAX82gv] group_zscore(ebit / (assets + 0.0001), industry) + group_zscore((cashflow_op - capex) / (assets + 0.0001), industry) + group_zscore(ts_delta(adj_net_income_avg, 60), subindustry) - group_zscore(debt / (assets + 0.0001), industry)  ->  sharpe=-0.150 fitness=-0.060 turnover=0.056 returns=-0.0181 margin=-0.00065 grade=INFERIOR
+17:21:51 pipeline [wpeX3ex1] group_zscore(ts_delta(ebit / (actual_sales_value_quarterly + 0.0001), 250), industry) - group_zscore(ts_delta(assets, 250) / (assets + 0.0001), industry)  ->  sharpe=+0.240 fitness=+0.080 turnover=0.044 returns=+0.0156 margin=+0.00071 grade=INFERIOR
+17:23:18 pipeline [6XEgZj5G] group_zscore(-ts_delta(debt / (assets + 0.0001), 250), industry) + group_zscore(ts_delta(cash_st, 250) / (assets + 0.0001), industry)  ->  sharpe=-0.560 fitness=-0.330 turnover=0.051 returns=-0.0438 margin=-0.00173 grade=INFERIOR
+17:23:49 pipeline [88LgVRVo] group_zscore(cashflow_op / (ebitda + 0.0001), industry) + group_zscore(current_ratio, industry)  ->  sharpe=-0.840 fitness=-0.620 turnover=0.028 returns=-0.0673 margin=-0.00484 grade=INFERIOR
+17:24:23 pipeline [6XEgZobE] group_zscore(ts_delta(actual_eps_value_quarterly, 250), industry) - group_zscore(ts_std_dev(actual_eps_value_quarterly, 500), industry)  ->  sharpe=-0.500 fitness=-0.260 turnover=0.049 returns=-0.0351 margin=-0.00143 grade=INFERIOR
+17:26:15 pipeline [xAnXVZmn] group_zscore(ts_delta((cashflow_op - capex) / (assets + 0.0001), 120), subindustry)  ->  sharpe=+0.370 fitness=+0.130 turnover=0.057 returns=+0.0152 margin=+0.00053 grade=INFERIOR
+17:27:13 pipeline [wpeX2qXd] group_zscore(ts_delta(ebit, 250) / (ts_mean(capex, 250) + 0.0001), subindustry)  ->  sharpe=+0.720 fitness=+0.350 turnover=0.024 returns=+0.0294 margin=+0.00244 grade=INFERIOR
+17:28:23 pipeline [WjgKok1k] group_zscore(anl4_afv4_cfps_mean / (bookvalue_ps + 0.0001), industry) - group_zscore((anl4_afv4_cfps_high - anl4_afv4_cfps_low) / (abs(anl4_afv4_cfps_mean) + 0.0001), industry)  ->  sharpe=+0.280 fitness=+0.100 turnover=0.032 returns=+0.0149 margin=+0.00092 grade=INFERIOR
+17:28:46 pipeline [omYQJQPl] group_zscore(cashflow_op / (ebitda + 0.0001), industry) - group_zscore(ts_mean(accrued_liabilities_total / (assets + 0.0001), 60), industry)  ->  sharpe=-0.390 fitness=-0.160 turnover=0.021 returns=-0.0223 margin=-0.00214 grade=INFERIOR
+17:29:10 pipeline [N1OkJqYw] group_zscore((cashflow_op - capex) / (assets + 0.0001), industry) + group_zscore(bookvalue_ps, industry)  ->  sharpe=+0.180 fitness=+0.080 turnover=0.026 returns=+0.0270 margin=+0.00204 grade=INFERIOR
+17:29:10 pipeline Fine-tuning 'group_zscore(ts_delta(ebit, 250) / (ts_mean(capex, 250) + 0.0001), subindustry)' across 27 setting combos
+17:32:21 pipeline   tune decay=0 neut=INDUSTRY trunc=0.1 -> sharpe=+0.720 fitness=+0.350 turnover=0.024 returns=+0.0294 margin=+0.00244 grade=INFERIOR
+17:32:33 pipeline   tune decay=0 neut=INDUSTRY trunc=0.05 -> sharpe=+0.720 fitness=+0.350 turnover=0.024 returns=+0.0294 margin=+0.00244 grade=INFERIOR
+17:33:03 pipeline   tune decay=0 neut=INDUSTRY trunc=0.08 -> sharpe=+0.720 fitness=+0.350 turnover=0.024 returns=+0.0294 margin=+0.00244 grade=INFERIOR
+17:35:17 pipeline   tune decay=0 neut=SUBINDUSTRY trunc=0.05 -> sharpe=+0.720 fitness=+0.350 turnover=0.024 returns=+0.0294 margin=+0.00244 grade=INFERIOR
+17:36:06 pipeline   tune decay=0 neut=SUBINDUSTRY trunc=0.08 -> sharpe=+0.720 fitness=+0.350 turnover=0.024 returns=+0.0294 margin=+0.00244 grade=INFERIOR
+17:36:34 pipeline   tune decay=0 neut=SUBINDUSTRY trunc=0.1 -> sharpe=+0.720 fitness=+0.350 turnover=0.024 returns=+0.0294 margin=+0.00244 grade=INFERIOR
+17:38:50 pipeline   tune decay=0 neut=MARKET trunc=0.08 -> sharpe=+0.720 fitness=+0.350 turnover=0.024 returns=+0.0294 margin=+0.00244 grade=INFERIOR
+17:40:06 pipeline   tune decay=0 neut=MARKET trunc=0.05 -> sharpe=+0.720 fitness=+0.350 turnover=0.024 returns=+0.0294 margin=+0.00244 grade=INFERIOR
+17:40:12 pipeline   tune decay=4 neut=INDUSTRY trunc=0.05 -> sharpe=+0.700 fitness=+0.340 turnover=0.023 returns=+0.0288 margin=+0.00251 grade=INFERIOR
+17:40:41 pipeline   tune decay=0 neut=MARKET trunc=0.1 -> sharpe=+0.720 fitness=+0.350 turnover=0.024 returns=+0.0294 margin=+0.00244 grade=INFERIOR
+17:41:44 pipeline   tune decay=4 neut=INDUSTRY trunc=0.08 -> sharpe=+0.700 fitness=+0.340 turnover=0.023 returns=+0.0288 margin=+0.00251 grade=INFERIOR
+17:42:05 pipeline   tune decay=4 neut=INDUSTRY trunc=0.1 -> sharpe=+0.700 fitness=+0.340 turnover=0.023 returns=+0.0288 margin=+0.00251 grade=INFERIOR
+17:42:51 pipeline   tune decay=4 neut=SUBINDUSTRY trunc=0.05 -> sharpe=+0.690 fitness=+0.330 turnover=0.022 returns=+0.0285 margin=+0.00255 grade=INFERIOR
+17:44:26 pipeline   tune decay=4 neut=SUBINDUSTRY trunc=0.08 -> sharpe=+0.690 fitness=+0.330 turnover=0.022 returns=+0.0285 margin=+0.00255 grade=INFERIOR
+17:44:50 pipeline   tune decay=4 neut=SUBINDUSTRY trunc=0.1 -> sharpe=+0.690 fitness=+0.330 turnover=0.022 returns=+0.0285 margin=+0.00255 grade=INFERIOR
+17:46:34 pipeline   tune decay=4 neut=MARKET trunc=0.08 -> sharpe=+0.690 fitness=+0.330 turnover=0.022 returns=+0.0285 margin=+0.00263 grade=INFERIOR
+17:47:54 pipeline   tune decay=4 neut=MARKET trunc=0.1 -> sharpe=+0.690 fitness=+0.330 turnover=0.022 returns=+0.0285 margin=+0.00263 grade=INFERIOR
+17:48:29 pipeline   tune decay=8 neut=INDUSTRY trunc=0.05 -> sharpe=+0.680 fitness=+0.320 turnover=0.021 returns=+0.0280 margin=+0.00262 grade=INFERIOR
+17:49:46 pipeline   tune decay=4 neut=MARKET trunc=0.05 -> sharpe=+0.690 fitness=+0.330 turnover=0.022 returns=+0.0285 margin=+0.00263 grade=INFERIOR
+17:51:04 pipeline   tune decay=8 neut=SUBINDUSTRY trunc=0.05 -> sharpe=+0.670 fitness=+0.310 turnover=0.021 returns=+0.0276 margin=+0.00263 grade=INFERIOR
+17:51:11 pipeline   tune decay=8 neut=INDUSTRY trunc=0.08 -> sharpe=+0.680 fitness=+0.320 turnover=0.021 returns=+0.0280 margin=+0.00262 grade=INFERIOR
+17:51:25 pipeline   tune decay=8 neut=INDUSTRY trunc=0.1 -> sharpe=+0.680 fitness=+0.320 turnover=0.021 returns=+0.0280 margin=+0.00262 grade=INFERIOR
+17:52:37 pipeline   tune decay=8 neut=SUBINDUSTRY trunc=0.1 -> sharpe=+0.670 fitness=+0.310 turnover=0.021 returns=+0.0276 margin=+0.00263 grade=INFERIOR
+17:53:19 pipeline   tune decay=8 neut=SUBINDUSTRY trunc=0.08 -> sharpe=+0.670 fitness=+0.310 turnover=0.021 returns=+0.0276 margin=+0.00263 grade=INFERIOR
+17:55:16 pipeline   tune decay=8 neut=MARKET trunc=0.08 -> sharpe=+0.670 fitness=+0.310 turnover=0.020 returns=+0.0276 margin=+0.00278 grade=INFERIOR
+17:55:18 pipeline   tune decay=8 neut=MARKET trunc=0.05 -> sharpe=+0.670 fitness=+0.310 turnover=0.020 returns=+0.0276 margin=+0.00278 grade=INFERIOR
+17:55:29 pipeline   tune decay=8 neut=MARKET trunc=0.1 -> sharpe=+0.670 fitness=+0.310 turnover=0.020 returns=+0.0276 margin=+0.00278 grade=INFERIOR
+17:55:29 pipeline Fine-tuning 'group_zscore(ts_delta((cashflow_op - capex) / (assets + 0.0001), 120), subindustry)' across 27 setting combos
+17:58:08 pipeline   tune decay=0 neut=INDUSTRY trunc=0.1 -> sharpe=+0.370 fitness=+0.130 turnover=0.057 returns=+0.0152 margin=+0.00053 grade=INFERIOR
+17:58:12 pipeline   tune decay=0 neut=INDUSTRY trunc=0.05 -> sharpe=+0.370 fitness=+0.130 turnover=0.057 returns=+0.0152 margin=+0.00053 grade=INFERIOR
+17:58:45 pipeline   tune decay=0 neut=INDUSTRY trunc=0.08 -> sharpe=+0.370 fitness=+0.130 turnover=0.057 returns=+0.0152 margin=+0.00053 grade=INFERIOR
+17:59:28 pipeline   tune decay=0 neut=SUBINDUSTRY trunc=0.05 -> sharpe=+0.370 fitness=+0.130 turnover=0.057 returns=+0.0152 margin=+0.00053 grade=INFERIOR
+17:59:54 pipeline   tune decay=0 neut=SUBINDUSTRY trunc=0.08 -> sharpe=+0.370 fitness=+0.130 turnover=0.057 returns=+0.0152 margin=+0.00053 grade=INFERIOR
+18:01:32 pipeline   tune decay=0 neut=SUBINDUSTRY trunc=0.1 -> sharpe=+0.370 fitness=+0.130 turnover=0.057 returns=+0.0152 margin=+0.00053 grade=INFERIOR
+18:01:48 pipeline   tune decay=0 neut=MARKET trunc=0.05 -> sharpe=+0.370 fitness=+0.130 turnover=0.057 returns=+0.0152 margin=+0.00053 grade=INFERIOR
+18:03:21 pipeline   tune decay=0 neut=MARKET trunc=0.08 -> sharpe=+0.370 fitness=+0.130 turnover=0.057 returns=+0.0152 margin=+0.00053 grade=INFERIOR
+18:03:45 pipeline   tune decay=0 neut=MARKET trunc=0.1 -> sharpe=+0.370 fitness=+0.130 turnover=0.057 returns=+0.0152 margin=+0.00053 grade=INFERIOR
+18:04:48 pipeline   tune decay=4 neut=INDUSTRY trunc=0.05 -> sharpe=+0.340 fitness=+0.110 turnover=0.052 returns=+0.0141 margin=+0.00054 grade=INFERIOR
+18:05:40 pipeline   tune decay=4 neut=INDUSTRY trunc=0.08 -> sharpe=+0.340 fitness=+0.110 turnover=0.052 returns=+0.0141 margin=+0.00054 grade=INFERIOR
+18:05:49 pipeline   tune decay=4 neut=INDUSTRY trunc=0.1 -> sharpe=+0.340 fitness=+0.110 turnover=0.052 returns=+0.0141 margin=+0.00054 grade=INFERIOR
+18:07:57 pipeline   tune decay=4 neut=SUBINDUSTRY trunc=0.08 -> sharpe=+0.340 fitness=+0.110 turnover=0.052 returns=+0.0142 margin=+0.00055 grade=INFERIOR
+18:09:06 brain simulate failed for 'group_zscore(ts_delta((cashflow_op - capex) / (assets + 0.0001), 120), subindustry)': ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+18:09:06 pipeline   tune decay=4 neut=MARKET trunc=0.05 -> ERROR: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+18:09:42 brain simulate failed for 'group_zscore(ts_delta((cashflow_op - capex) / (assets + 0.0001), 120), subindustry)': HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations/4eJlnc8RK4IvaW0vDEE5qU5 (Caused by SSLError(SSLZeroReturnError(6, 'TLS/SSL connection has been closed (EOF) (_ssl.c:1032)')))
+18:09:42 pipeline   tune decay=4 neut=SUBINDUSTRY trunc=0.05 -> ERROR: HTTPSConnectionPool(host='api.worldquantbrain.com', port=443): Max retries exceeded with url: /simulations/4eJlnc8RK4IvaW0vDEE5qU5 (Caused by SSLError(SSLZeroReturnError(6, 'TLS/SSL connection has been closed (EOF) (_ssl.c:1032)')))
+18:09:43 brain simulate failed for 'group_zscore(ts_delta((cashflow_op - capex) / (assets + 0.0001), 120), subindustry)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+18:09:43 pipeline   tune decay=4 neut=MARKET trunc=0.1 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+18:09:43 brain simulate failed for 'group_zscore(ts_delta((cashflow_op - capex) / (assets + 0.0001), 120), subindustry)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+18:09:43 pipeline   tune decay=8 neut=INDUSTRY trunc=0.05 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+18:09:44 brain simulate failed for 'group_zscore(ts_delta((cashflow_op - capex) / (assets + 0.0001), 120), subindustry)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+18:09:44 pipeline   tune decay=8 neut=INDUSTRY trunc=0.08 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+18:09:44 brain simulate failed for 'group_zscore(ts_delta((cashflow_op - capex) / (assets + 0.0001), 120), subindustry)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+18:09:44 pipeline   tune decay=8 neut=INDUSTRY trunc=0.1 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+18:09:44 brain simulate failed for 'group_zscore(ts_delta((cashflow_op - capex) / (assets + 0.0001), 120), subindustry)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+18:09:44 pipeline   tune decay=8 neut=SUBINDUSTRY trunc=0.05 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+18:09:44 brain simulate failed for 'group_zscore(ts_delta((cashflow_op - capex) / (assets + 0.0001), 120), subindustry)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+18:09:44 pipeline   tune decay=8 neut=SUBINDUSTRY trunc=0.08 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+18:09:45 brain simulate failed for 'group_zscore(ts_delta((cashflow_op - capex) / (assets + 0.0001), 120), subindustry)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+18:09:45 pipeline   tune decay=8 neut=SUBINDUSTRY trunc=0.1 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+18:09:45 brain simulate failed for 'group_zscore(ts_delta((cashflow_op - capex) / (assets + 0.0001), 120), subindustry)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+18:09:45 pipeline   tune decay=8 neut=MARKET trunc=0.05 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+18:09:45 brain simulate failed for 'group_zscore(ts_delta((cashflow_op - capex) / (assets + 0.0001), 120), subindustry)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+18:09:45 pipeline   tune decay=8 neut=MARKET trunc=0.08 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+18:09:46 brain simulate failed for 'group_zscore(ts_delta((cashflow_op - capex) / (assets + 0.0001), 120), subindustry)': submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+18:09:46 pipeline   tune decay=8 neut=MARKET trunc=0.1 -> ERROR: submit failed HTTP 429: {"detail":"CONCURRENT_SIMULATION_LIMIT_EXCEEDED"}
+18:11:10 pipeline   tune decay=4 neut=SUBINDUSTRY trunc=0.1 -> sharpe=+0.340 fitness=+0.110 turnover=0.052 returns=+0.0142 margin=+0.00055 grade=INFERIOR
+18:11:48 pipeline   tune decay=4 neut=MARKET trunc=0.08 -> sharpe=+0.340 fitness=+0.110 turnover=0.050 returns=+0.0143 margin=+0.00057 grade=INFERIOR
+18:11:48 pipeline Fine-tuning 'group_zscore(anl4_afv4_cfps_mean / (bookvalue_ps + 0.0001), industry) - group_zscore((anl4_afv4_cfps_high - anl4_afv4_cfps_low) / (abs(anl4_afv4_cfps_mean) + 0.0001), industry)' across 27 setting combos
+18:14:06 pipeline   tune decay=0 neut=INDUSTRY trunc=0.05 -> sharpe=+0.280 fitness=+0.100 turnover=0.032 returns=+0.0149 margin=+0.00092 grade=INFERIOR
+18:15:32 pipeline   tune decay=0 neut=SUBINDUSTRY trunc=0.05 -> sharpe=+0.410 fitness=+0.160 turnover=0.035 returns=+0.0198 margin=+0.00115 grade=INFERIOR
+18:15:55 pipeline   tune decay=0 neut=INDUSTRY trunc=0.1 -> sharpe=+0.280 fitness=+0.100 turnover=0.032 returns=+0.0149 margin=+0.00092 grade=INFERIOR
+18:16:49 pipeline   tune decay=0 neut=INDUSTRY trunc=0.08 -> sharpe=+0.280 fitness=+0.100 turnover=0.032 returns=+0.0149 margin=+0.00092 grade=INFERIOR
+18:17:23 pipeline   tune decay=0 neut=SUBINDUSTRY trunc=0.1 -> sharpe=+0.410 fitness=+0.160 turnover=0.035 returns=+0.0198 margin=+0.00115 grade=INFERIOR
+18:18:39 pipeline   tune decay=0 neut=MARKET trunc=0.05 -> sharpe=+0.270 fitness=+0.090 turnover=0.031 returns=+0.0145 margin=+0.00093 grade=INFERIOR
+18:18:42 pipeline   tune decay=0 neut=SUBINDUSTRY trunc=0.08 -> sharpe=+0.410 fitness=+0.160 turnover=0.035 returns=+0.0198 margin=+0.00115 grade=INFERIOR
+18:20:13 pipeline   tune decay=0 neut=MARKET trunc=0.08 -> sharpe=+0.270 fitness=+0.090 turnover=0.031 returns=+0.0145 margin=+0.00093 grade=INFERIOR
+18:21:28 pipeline   tune decay=0 neut=MARKET trunc=0.1 -> sharpe=+0.270 fitness=+0.090 turnover=0.031 returns=+0.0145 margin=+0.00093 grade=INFERIOR
+18:21:40 pipeline   tune decay=4 neut=INDUSTRY trunc=0.05 -> sharpe=+0.290 fitness=+0.100 turnover=0.029 returns=+0.0149 margin=+0.00102 grade=INFERIOR
+18:22:22 pipeline   tune decay=4 neut=INDUSTRY trunc=0.08 -> sharpe=+0.290 fitness=+0.100 turnover=0.029 returns=+0.0149 margin=+0.00102 grade=INFERIOR
+18:23:36 pipeline   tune decay=4 neut=INDUSTRY trunc=0.1 -> sharpe=+0.290 fitness=+0.100 turnover=0.029 returns=+0.0149 margin=+0.00102 grade=INFERIOR
+18:23:46 pipeline   tune decay=4 neut=SUBINDUSTRY trunc=0.08 -> sharpe=+0.400 fitness=+0.160 turnover=0.031 returns=+0.0195 margin=+0.00124 grade=INFERIOR
+18:25:20 pipeline   tune decay=4 neut=SUBINDUSTRY trunc=0.05 -> sharpe=+0.400 fitness=+0.160 turnover=0.031 returns=+0.0195 margin=+0.00124 grade=INFERIOR
+18:27:18 pipeline   tune decay=4 neut=MARKET trunc=0.05 -> sharpe=+0.270 fitness=+0.090 turnover=0.027 returns=+0.0144 margin=+0.00105 grade=INFERIOR
+18:28:06 pipeline   tune decay=4 neut=MARKET trunc=0.08 -> sharpe=+0.270 fitness=+0.090 turnover=0.027 returns=+0.0144 margin=+0.00105 grade=INFERIOR
+18:28:22 pipeline   tune decay=4 neut=SUBINDUSTRY trunc=0.1 -> sharpe=+0.400 fitness=+0.160 turnover=0.031 returns=+0.0195 margin=+0.00124 grade=INFERIOR
+18:29:10 pipeline   tune decay=4 neut=MARKET trunc=0.1 -> sharpe=+0.270 fitness=+0.090 turnover=0.027 returns=+0.0144 margin=+0.00105 grade=INFERIOR
+18:30:35 pipeline   tune decay=8 neut=INDUSTRY trunc=0.05 -> sharpe=+0.300 fitness=+0.110 turnover=0.028 returns=+0.0160 margin=+0.00115 grade=INFERIOR
+18:31:35 pipeline   tune decay=8 neut=INDUSTRY trunc=0.1 -> sharpe=+0.300 fitness=+0.110 turnover=0.028 returns=+0.0160 margin=+0.00115 grade=INFERIOR
+18:32:39 pipeline   tune decay=8 neut=INDUSTRY trunc=0.08 -> sharpe=+0.300 fitness=+0.110 turnover=0.028 returns=+0.0160 margin=+0.00115 grade=INFERIOR
+18:32:46 pipeline   tune decay=8 neut=SUBINDUSTRY trunc=0.05 -> sharpe=+0.420 fitness=+0.170 turnover=0.030 returns=+0.0205 margin=+0.00138 grade=INFERIOR
+18:34:49 pipeline   tune decay=8 neut=MARKET trunc=0.05 -> sharpe=+0.280 fitness=+0.100 turnover=0.025 returns=+0.0149 margin=+0.00119 grade=INFERIOR
+18:34:55 pipeline   tune decay=8 neut=SUBINDUSTRY trunc=0.08 -> sharpe=+0.420 fitness=+0.170 turnover=0.030 returns=+0.0205 margin=+0.00138 grade=INFERIOR
+18:35:09 pipeline   tune decay=8 neut=SUBINDUSTRY trunc=0.1 -> sharpe=+0.420 fitness=+0.170 turnover=0.030 returns=+0.0205 margin=+0.00138 grade=INFERIOR
+18:37:12 pipeline   tune decay=8 neut=MARKET trunc=0.1 -> sharpe=+0.280 fitness=+0.100 turnover=0.025 returns=+0.0149 margin=+0.00119 grade=INFERIOR
+18:37:30 pipeline   tune decay=8 neut=MARKET trunc=0.08 -> sharpe=+0.280 fitness=+0.100 turnover=0.025 returns=+0.0149 margin=+0.00119 grade=INFERIOR
+18:37:30 runner Round done. Submitted this run: 0 ([]). Total submitted: 0/10.

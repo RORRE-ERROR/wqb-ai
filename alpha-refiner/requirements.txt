@@ -1,0 +1,5 @@
+# Required for the program to run (no-AI mode):
+requests>=2.28
+
+# OPTIONAL — only needed if you choose "Use AI? y" at runtime:
+anthropic>=0.40

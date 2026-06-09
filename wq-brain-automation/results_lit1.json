@@ -1,0 +1,653 @@
+{
+  "submitted_this_run": [],
+  "submitted_total": [],
+  "target": 20,
+  "results": [
+    {
+      "expression": "scale((ts_sum(close, 7) / 7) - close) + 20 * scale(ts_corr(vwap, ts_delay(close, 5), 230))",
+      "alpha_id": "e7r8Jd7J",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 1.35,
+      "fitness": 1.5,
+      "turnover": 0.146,
+      "drawdown": 0.1637,
+      "returns": 0.181,
+      "margin": 0.002478,
+      "grade": "AVERAGE",
+      "failing_checks": [],
+      "settings": {
+        "decay": 4,
+        "neutralization": "MARKET",
+        "truncation": 0.05
+      },
+      "submitted": false
+    },
+    {
+      "expression": "scale((ts_sum(close, 7) / 7) - close) + 20 * scale(ts_corr(vwap, ts_delay(close, 5), 230))",
+      "alpha_id": "pw7JrN63",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 1.49,
+      "fitness": 1.03,
+      "turnover": 0.2905,
+      "drawdown": 0.0851,
+      "returns": 0.1377,
+      "margin": 0.000948,
+      "grade": "AVERAGE",
+      "failing_checks": [],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "ts_rank(volume / adv20, 20) * ts_rank(-1 * ts_delta(close, 7), 8)",
+      "alpha_id": "2rKqPY0Y",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 1.56,
+      "fitness": 0.73,
+      "turnover": 0.511,
+      "drawdown": 0.0626,
+      "returns": 0.1116,
+      "margin": 0.000437,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_FITNESS"
+      ],
+      "settings": {
+        "decay": 4,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.05
+      },
+      "submitted": false
+    },
+    {
+      "expression": "ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))",
+      "alpha_id": "npWk0QJ3",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 1.82,
+      "fitness": 0.71,
+      "turnover": 1.07,
+      "drawdown": 0.0991,
+      "returns": 0.163,
+      "margin": 0.000305,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_FITNESS",
+        "HIGH_TURNOVER"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.1
+      },
+      "submitted": false
+    },
+    {
+      "expression": "ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))",
+      "alpha_id": "bl925kEM",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 1.82,
+      "fitness": 0.71,
+      "turnover": 1.07,
+      "drawdown": 0.0991,
+      "returns": 0.163,
+      "margin": 0.000305,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_FITNESS",
+        "HIGH_TURNOVER"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "ts_rank(volume / adv20, 20) * ts_rank(-1 * ts_delta(close, 7), 8)",
+      "alpha_id": "XgKwQgxz",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 1.64,
+      "fitness": 0.56,
+      "turnover": 0.9395,
+      "drawdown": 0.0694,
+      "returns": 0.1109,
+      "margin": 0.000236,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_FITNESS",
+        "HIGH_TURNOVER"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "(-1 * ((low - close) * power(open, 5))) / ((low - high) * power(close, 5))",
+      "alpha_id": "akO2Zgw1",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 1.61,
+      "fitness": 0.47,
+      "turnover": 1.3713,
+      "drawdown": 0.0677,
+      "returns": 0.1147,
+      "margin": 0.000167,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_FITNESS",
+        "HIGH_TURNOVER",
+        "CONCENTRATED_WEIGHT"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "-1 * ts_corr(high, rank(volume), 5)",
+      "alpha_id": "9qRPvdz9",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 1.27,
+      "fitness": 0.34,
+      "turnover": 0.7352,
+      "drawdown": 0.0756,
+      "returns": 0.0521,
+      "margin": 0.000142,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_FITNESS",
+        "HIGH_TURNOVER"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "(-1 * rank(ts_std_dev(high, 10))) * ts_corr(high, volume, 10)",
+      "alpha_id": "RRrZ3lXn",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.91,
+      "fitness": 0.32,
+      "turnover": 0.4538,
+      "drawdown": 0.0749,
+      "returns": 0.0562,
+      "margin": 0.000247,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "sqrt(high * low) - vwap",
+      "alpha_id": "N1OWmOm8",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 1.21,
+      "fitness": 0.3,
+      "turnover": 1.3766,
+      "drawdown": 0.0661,
+      "returns": 0.0874,
+      "margin": 0.000127,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "HIGH_TURNOVER",
+        "CONCENTRATED_WEIGHT"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "-1 * ts_corr(open, volume, 10)",
+      "alpha_id": "LLRbW16L",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.86,
+      "fitness": 0.26,
+      "turnover": 0.4818,
+      "drawdown": 0.0596,
+      "returns": 0.0443,
+      "margin": 0.000184,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "LOW_SUB_UNIVERSE_SHARPE"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "(rank(ts_delay((high - low) / (ts_sum(close, 5) / 5), 2)) * rank(rank(volume))) / (((high - low) / (ts_sum(close, 5) / 5)) / (vwap - close))",
+      "alpha_id": "akO2Z0AW",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 1.05,
+      "fitness": 0.25,
+      "turnover": 1.4382,
+      "drawdown": 0.0842,
+      "returns": 0.0818,
+      "margin": 0.000114,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "HIGH_TURNOVER"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "-1 * (ts_delta(ts_corr(high, volume, 5), 5) * rank(ts_std_dev(close, 20)))",
+      "alpha_id": "N1OWw2rq",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.87,
+      "fitness": 0.18,
+      "turnover": 0.8227,
+      "drawdown": 0.0571,
+      "returns": 0.0361,
+      "margin": 8.8e-05,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "HIGH_TURNOVER"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "(-1 * rank(ts_delta(returns, 3))) * ts_corr(open, volume, 10)",
+      "alpha_id": "3qAYbA0Z",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.75,
+      "fitness": 0.16,
+      "turnover": 0.884,
+      "drawdown": 0.0722,
+      "returns": 0.0413,
+      "margin": 9.3e-05,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "HIGH_TURNOVER",
+        "LOW_SUB_UNIVERSE_SHARPE"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "-1 * rank(ts_covariance(rank(high), rank(volume), 5))",
+      "alpha_id": "A13JW77E",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.71,
+      "fitness": 0.15,
+      "turnover": 0.6529,
+      "drawdown": 0.0862,
+      "returns": 0.0276,
+      "margin": 8.5e-05,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "scale((ts_corr(adv20, low, 5) + ((high + low) / 2)) - close)",
+      "alpha_id": "d5Q8VXEg",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.71,
+      "fitness": 0.15,
+      "turnover": 1.1173,
+      "drawdown": 0.1784,
+      "returns": 0.048,
+      "margin": 8.6e-05,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "HIGH_TURNOVER",
+        "CONCENTRATED_WEIGHT"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "-1 * rank(ts_covariance(rank(close), rank(volume), 5))",
+      "alpha_id": "pw7JXg3q",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.69,
+      "fitness": 0.14,
+      "turnover": 0.6433,
+      "drawdown": 0.0674,
+      "returns": 0.0264,
+      "margin": 8.2e-05,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "-1 * (rank(ts_sum(ts_delay(close, 5), 20) / 20) * ts_corr(close, volume, 2) * rank(ts_corr(ts_sum(close, 5), ts_sum(close, 20), 2)))",
+      "alpha_id": "88Lk99jo",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.45,
+      "fitness": 0.04,
+      "turnover": 1.2245,
+      "drawdown": 0.0635,
+      "returns": 0.0119,
+      "margin": 1.9e-05,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "HIGH_TURNOVER",
+        "LOW_SUB_UNIVERSE_SHARPE"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "-1 * ts_corr(rank(open), rank(volume), 10)",
+      "alpha_id": "3qAYbZ9O",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.14,
+      "fitness": 0.01,
+      "turnover": 0.4758,
+      "drawdown": 0.0671,
+      "returns": 0.0051,
+      "margin": 2.2e-05,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "LOW_SUB_UNIVERSE_SHARPE"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "-1 * ts_rank(ts_decay_linear(ts_corr(group_neutralize(vwap, sector), volume, 4), 8), 6)",
+      "alpha_id": "88Lkdgmv",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 0.03,
+      "fitness": 0.0,
+      "turnover": 0.596,
+      "drawdown": 0.074,
+      "returns": 0.0009,
+      "margin": 3e-06,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_SHARPE",
+        "LOW_FITNESS"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    }
+  ],
+  "near_misses": [
+    {
+      "expression": "scale((ts_sum(close, 7) / 7) - close) + 20 * scale(ts_corr(vwap, ts_delay(close, 5), 230))",
+      "alpha_id": "e7r8Jd7J",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 1.35,
+      "fitness": 1.5,
+      "turnover": 0.146,
+      "drawdown": 0.1637,
+      "returns": 0.181,
+      "margin": 0.002478,
+      "grade": "AVERAGE",
+      "failing_checks": [],
+      "settings": {
+        "decay": 4,
+        "neutralization": "MARKET",
+        "truncation": 0.05
+      },
+      "submitted": false
+    },
+    {
+      "expression": "scale((ts_sum(close, 7) / 7) - close) + 20 * scale(ts_corr(vwap, ts_delay(close, 5), 230))",
+      "alpha_id": "pw7JrN63",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 1.49,
+      "fitness": 1.03,
+      "turnover": 0.2905,
+      "drawdown": 0.0851,
+      "returns": 0.1377,
+      "margin": 0.000948,
+      "grade": "AVERAGE",
+      "failing_checks": [],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "ts_rank(volume / adv20, 20) * ts_rank(-1 * ts_delta(close, 7), 8)",
+      "alpha_id": "2rKqPY0Y",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 1.56,
+      "fitness": 0.73,
+      "turnover": 0.511,
+      "drawdown": 0.0626,
+      "returns": 0.1116,
+      "margin": 0.000437,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_FITNESS"
+      ],
+      "settings": {
+        "decay": 4,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.05
+      },
+      "submitted": false
+    },
+    {
+      "expression": "ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))",
+      "alpha_id": "npWk0QJ3",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 1.82,
+      "fitness": 0.71,
+      "turnover": 1.07,
+      "drawdown": 0.0991,
+      "returns": 0.163,
+      "margin": 0.000305,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_FITNESS",
+        "HIGH_TURNOVER"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.1
+      },
+      "submitted": false
+    },
+    {
+      "expression": "ts_rank(volume, 32) * (1 - ts_rank((close + high) - low, 16)) * (1 - ts_rank(returns, 32))",
+      "alpha_id": "bl925kEM",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 1.82,
+      "fitness": 0.71,
+      "turnover": 1.07,
+      "drawdown": 0.0991,
+      "returns": 0.163,
+      "margin": 0.000305,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_FITNESS",
+        "HIGH_TURNOVER"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "ts_rank(volume / adv20, 20) * ts_rank(-1 * ts_delta(close, 7), 8)",
+      "alpha_id": "XgKwQgxz",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 1.64,
+      "fitness": 0.56,
+      "turnover": 0.9395,
+      "drawdown": 0.0694,
+      "returns": 0.1109,
+      "margin": 0.000236,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_FITNESS",
+        "HIGH_TURNOVER"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "(-1 * ((low - close) * power(open, 5))) / ((low - high) * power(close, 5))",
+      "alpha_id": "akO2Zgw1",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 1.61,
+      "fitness": 0.47,
+      "turnover": 1.3713,
+      "drawdown": 0.0677,
+      "returns": 0.1147,
+      "margin": 0.000167,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_FITNESS",
+        "HIGH_TURNOVER",
+        "CONCENTRATED_WEIGHT"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    },
+    {
+      "expression": "-1 * ts_corr(high, rank(volume), 5)",
+      "alpha_id": "9qRPvdz9",
+      "status": "COMPLETE",
+      "error": null,
+      "sharpe": 1.27,
+      "fitness": 0.34,
+      "turnover": 0.7352,
+      "drawdown": 0.0756,
+      "returns": 0.0521,
+      "margin": 0.000142,
+      "grade": "INFERIOR",
+      "failing_checks": [
+        "LOW_FITNESS",
+        "HIGH_TURNOVER"
+      ],
+      "settings": {
+        "decay": 0,
+        "neutralization": "INDUSTRY",
+        "truncation": 0.08
+      },
+      "submitted": false
+    }
+  ]
+}

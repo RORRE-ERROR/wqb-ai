@@ -1,0 +1,8 @@
+[
+  {"expr": "rank(pcr_oi_60)", "decay": 4, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "opt-pcroi60", "category": "disc"},
+  {"expr": "-1 * rank(pcr_oi_60)", "decay": 4, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "opt-pcroi60neg", "category": "disc"},
+  {"expr": "ts_zscore(pcr_vol_20, 22)", "decay": 4, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "opt-pcrvol20z", "category": "disc"},
+  {"expr": "-1 * ts_zscore(pcr_vol_20, 22)", "decay": 4, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "opt-pcrvol20zneg", "category": "disc"},
+  {"expr": "rank(pcr_vol_all)", "decay": 4, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "opt-pcrvolall", "category": "disc"},
+  {"expr": "-1 * ts_delta(pcr_oi_120, 20)", "decay": 4, "neut": "SUBINDUSTRY", "trunc": 0.01, "source": "opt-pcroi120delta", "category": "disc"}
+]

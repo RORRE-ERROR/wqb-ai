@@ -1,0 +1,15 @@
+{
+  "expressions": [
+    "signed_power(rank(-1 * ts_corr(high, rank(volume), 5)) * rank(ts_std_dev(returns, 20)), 0.0027)",
+    "signed_power(rank(-1 * ts_corr(open, volume, 10)) * rank(volume / adv20), 0.0027)",
+    "signed_power(rank(-1 * ts_corr((high + low) / 2, volume, 10)) * rank(ts_rank(volume, 60)), 0.0027)",
+    "signed_power((-1 * rank(ts_std_dev(high, 10))) * ts_corr(high, volume, 10), 0.0027)",
+    "signed_power(rank(-1 * ts_covariance(rank(close), rank(volume), 5)) * rank(ts_rank(volume, 40)), 0.0027)",
+    "signed_power(rank(-1 * ts_corr(low, rank(volume), 5)) * rank(volume / adv20), 0.0027)",
+    "signed_power((-1 * rank(ts_std_dev(returns, 60))) * rank(volume / adv20), 0.0027)",
+    "signed_power(rank(ts_mean(abs(returns) / (volume + 1), 20)) * rank(ts_std_dev(returns, 20)), 0.0027)",
+    "signed_power(rank(ts_delta(close, 120) / (ts_delay(close, 120) + 0.0001)) * rank(volume / adv20), 0.0027)",
+    "signed_power(-1 * ts_rank(ts_decay_linear(ts_corr(group_neutralize(vwap, industry), volume, 6), 12), 6) * rank(ts_rank(volume, 60)), 0.0027)",
+    "signed_power(rank(ts_rank(volume, 32)) * rank(1 - ts_rank((close + high) - low, 16)) * rank(1 - ts_rank(returns, 32)), 0.0027)"
+  ]
+}
